@@ -1,0 +1,1 @@
+We make extensive use of CI testing using github actions. Special focus is set on End to End Testing where we deploy a running instance of Dataland inside the Github runner and execute test cases against the deployment "as a user would". 
