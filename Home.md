@@ -2,7 +2,8 @@ Welcome to the Dataland wiki!
 
 _Feel free to add the following info to a matching place in the text:_
 
-If a user wants to view the code for the end-to-end tests in an IDE, he should first run the following gradle task: `./gradlew :dataland-e2etests:generateBackendClient`.
+If a user wants to view the code for the end-to-end tests in an IDE, he should first run the following gradle task:
+`./gradlew :dataland-e2etests:generateBackendClient`.
 Only then will the necessary client APIs be generated, which the end-to-end-tests use to access the backend.
 
 # Architecture
