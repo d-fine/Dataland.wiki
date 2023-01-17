@@ -7,3 +7,6 @@ Welcome to the Dataland wiki!
 # Testing
 [CI Testing patterns](CI-Testing-patterns)
 
+# Use the API via Excel
+[Use the API via Excel](API-via-Excel)
+
