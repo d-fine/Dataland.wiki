@@ -8,3 +8,7 @@ No RequestMappings outside the module api should exist. The Interfaces should no
 
 # Architecture
 TODO: Backend, EDC, EuroDaT, External Systems, UI
+
+## Architecture Diagram
+
+The overall architecture is visualized in this diagram: https://github.com/d-fine/Dataland/blob/main/documentation/architecture.drawio 
