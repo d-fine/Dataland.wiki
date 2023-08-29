@@ -36,4 +36,4 @@ To experiment and explore the API hands on, use the Swagger UIs available under:
 
 # Support
 
-In case unexpected behavior occurs or it is not clear how to use certain features, reach out to the technical support available under dataland@d-fine.com.
+In case unexpected behavior occurs or it is not clear how to use certain features, reach out to the technical support available under dataland@d-fine.de.
