@@ -4,6 +4,9 @@ Welcome to the Dataland wiki!
 # Architecture
 [General architecture patterns](General-architecture-patterns)
 
+# Use the API
+[Use the API](Use-the-API)
+
 # Use the API via Excel
 [Use the API via Excel](API-via-Excel)
 
