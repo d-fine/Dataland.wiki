@@ -1,3 +1,1 @@
-Pathways to Paris..... 
-
-[I'm a relative reference to a repository file](../blob/Machteld1-Data-Framework-docu/documentation/frameworks/Dataland%20PtP%20Data%20Framework.pdf)
+[User documentation for Pathways to Paris Framework](../blob/Machteld1-Data-Framework-docu/documentation/frameworks/Dataland%20PtP%20Data%20Framework.pdf)
