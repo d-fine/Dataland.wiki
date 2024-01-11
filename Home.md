@@ -7,9 +7,6 @@ Welcome to the Dataland wiki!
 # Use the API
 [Use the API](Use-the-API)
 
-# Use the API via Excel
-[Use the API via Excel](API-via-Excel)
-
 # Contribution
 
 Please find our contribution guideline [here](https://github.com/d-fine/Dataland/blob/main/contribution/contribution.md).
