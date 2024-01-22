@@ -45,6 +45,8 @@ The _Lieferkettensorgfaltspflichtengesetz_ (LkSG) is a German law requiring comp
 
 The Pathways to Paris (PtP) framework was developed by WWF Germany and PwC Germany to capture companies’ progress on Paris-compatible transformation paths that are necessary to achieve the goals of the Paris climate protection agreement.
 
+Please visit [pathwaystoparis.com](https://pathwaystoparis.com/en/) for more information.
+
 ## 5. Small and Medium-sized Entreprises
 
 This SME questionnaire has been developed in partnership with the State of Hessen and the chamber of commerce in Germany. It aims to help small and medium enterprises report on sustainability.
