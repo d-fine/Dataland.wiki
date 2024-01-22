@@ -23,7 +23,21 @@ You can request data from multiple companies for multiple frameworks by providin
 
 ## 3. Upload data
 
+
+
+!!! tip
+    To get user provider rights, please reach out to [dataland@d-fine.de](dataland@d-fine.de).
+
 # Supported frameworks
+Dataland currently supports 6 frameworks, giving users the possibility to explore, download, request and upload data for these frameworks. New frameworks are being regularly added to the platform. If you would like to request the addition of a framework, please contact [erik.breen@dataland.com](erik.breen@dataland.com).
+
+## 1. EU Taxonomy (for financial and non-financial companies)
+## 2. Sustainable Finance Disclosure Regulation (SFDR)
+## 3. German Supply Chain Due Diligence Act (_Lieferkettensorgfaltspflichtengesetz_ (LkSG))
+## 4. Pathways to Paris (PtP)
+## 5. Small and Medium-sized Entreprises (SME)
+## 6. ESG Questionnaire für Corporate Schuldscheindarlehen
+This ESG questionnaire has been jointly developed by GDV and VÖB to help insurers and public banks meet their legal and regulatory sustainability requirements.
 
 # Contribution
 
