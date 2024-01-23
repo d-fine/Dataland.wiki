@@ -62,6 +62,8 @@ This SME questionnaire has been developed in partnership with the State of Hesse
 
 This ESG questionnaire has been jointly developed by GDV and VÖB to help insurers and public banks meet their legal and regulatory sustainability requirements. It is currently only available in German and relevant for companies, which are obliged to report under the CSRD Directive and / or obliged to report on sustainability in accordance with the disclosure requirements of Articles 19a and 29a of Directive 2023/34/EU.
 
+You can find more information on the ESG Questionnaire [here](https://github.com/d-fine/Dataland/blob/main/documentation/frameworks/ESG%20Fragebogen%20Corporate%20Schuldscheindarlehen.pdf).
+
 # Contribution
 
 Please find our contribution guideline [here](https://github.com/d-fine/Dataland/blob/main/contribution/contribution.md).
