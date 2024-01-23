@@ -33,6 +33,9 @@ Dataland currently supports 6 frameworks, giving users the possibility to explor
 
 The EU Taxonomy regulation supports companies (both financial and non-financial) in capturing their environmentally sustainable economic activities.
 
+* Please find the documentation for the EU Taxonomy framework for **non-financial** companies [here](blob/main/documentation/frameworks/Dataland EU Taxonomy Data Frameworks IS v1_0.pdf)
+* Please find the documentation for the EU Taxonomy framework for **financial** companies here
+
 ## 2. Sustainable Finance Disclosure Regulation
 
 The Sustainable Finance Disclosure Regulation (SFDR) helps investors to properly assess how sustainability risks are integrated in the investment decision process.
