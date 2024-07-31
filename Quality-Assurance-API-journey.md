@@ -1,6 +1,6 @@
 In Dataland, external contributors can support Quality Assurance by handing in so-called _Quality Assurance Reports_. Based on the quality assurance reports, data uploaders or Dataland itself can improve the quality of their data sets. The quality assurance reports are available to any Dataland user. Data quality reports will be displayed in the front end next to the data set itself. Generally, the company association of the provider of the data quality report will be visible.
 
-The creation of a data quality report has 4 steps which will be described in the following:
+The creation and upload of a data quality report is described in the following:
 
 ## Downloading a data set to perform QA
 
@@ -44,8 +44,11 @@ The value of 1'100 Tons of Co2e Scope 2 green house gas emissions should be vali
 
 With this reference, the document in question can be downloaded from the [`GET /{documentId}`](https://dataland.com/documents/swagger-ui/index.html#/document-controller/getDocument) endpoint of the [Document API](https://dataland.com/documents/swagger-ui/index.html#/)
 
-## Creating a QA result
-A QA re
+## Creating a QA Report
+For each framework, a corresponding QA report data model will be created. The exact data model is still under development and the working version of the API and data model can be found in this [OpenApi `.json` file](https://raw.githubusercontent.com/d-fine/Dataland/DALA-4577_introduce_qa_reports_prototype/dataland-qa-service/qaServiceOpenApi.json).
+
+Generally, the Qa Report data model will mimic the framework data model but have a `comment`, `verdict`, and `correctedData` field for each data point. The `correctedData` field should still contain all values of the data point that were correct and have incorrect values corrected. E.g. in the example above, if the value of 1100 was correct but the page on which the information can be found was 62 instead of 60 the Qa Report should look as follows:
+
 
 ## Uploading a QA result
 >[!NOTE]
