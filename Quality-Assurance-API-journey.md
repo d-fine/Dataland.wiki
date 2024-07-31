@@ -44,7 +44,7 @@ In a data set, many data points will be accompanied by a data source. Taking thi
 ```
 The value of 1'100 Tons of Co2e Scope 2 green house gas emissions should be validatable against page 60 of the document with reference `dfc3d090d4d1265f1b7dc41f52fdadf7b249af9fd852079936c4c830f4b91200`.
 
-With this reference, the document in question can be downloaded from the [`GET /{documentId}`](https://dataland.com/documents/swagger-ui/index.html#/document-controller/getDocument) endpoint of the [Document API](https://dataland.com/documents/swagger-ui/index.html#/)
+With this reference, the document in question can be downloaded from the [`GET /{documentId}`](https://dataland.com/documents/swagger-ui/index.html#/document-controller/getDocument) endpoint of the [Document API](https://dataland.com/documents/swagger-ui/index.html#/).
 
 ## Creating a QA Report
 For each framework, a corresponding QA report data model will be created. The exact data model is still under development and the working version of the API and data model can be found in this [OpenApi `.json` file](https://raw.githubusercontent.com/d-fine/Dataland/DALA-4577_introduce_qa_reports_prototype/dataland-qa-service/qaServiceOpenApi.json).
