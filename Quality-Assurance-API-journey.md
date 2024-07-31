@@ -59,9 +59,9 @@ Generally, the Qa Report data model will mimic the framework data model but have
     "environmental": {
       "greenhouseGasEmissions": {
         "scope1GhgEmissionsInTonnes": {
-		      "comment": "The state page is incorrect",
-		      "verdict": "QaRejected",
-		      "correctedData": {
+		  "comment": "The state page is incorrect",
+		  "verdict": "QaRejected",
+		  "correctedData": {
             "value": 1100,
             "quality": "Reported",
             "comment": "The company's greenhouse gas emissions for Scope 1 is 1,100 tons of CO2e in 2023.",
