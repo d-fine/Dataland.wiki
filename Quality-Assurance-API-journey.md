@@ -1,7 +1,43 @@
-Creating a data quality result 
+## Downloading a data set to perform QA
 
 Quality assurance can be performed for data sets in `QaStatus` `Accepted` or `Pending`.
 1. Datasets for which Quality Assurance is outstanding can be identified by using the [`GET /datasets`](https://test.dataland.com/qa/swagger-ui/index.html#/qa-controller/getUnreviewedDatasetsIds) endpoint of the [Dataland QA API](https://dataland.com/qa/swagger-ui/index.html#/). `Reviewer` rights are required to access these.
 1. An overview of datasets that are already accepted can be accessed through the [`GET /metadata`](https://dataland.com/api/swagger-ui/index.html#/meta-data-controller/getListOfDataMetaInfo) endpoint of the [Dataset API](https://dataland.com/api/swagger-ui/index.html#)
-1. For datasets in both, `Pending` and `Accepted` status, the [`Get /datasets/{dataId}`](https://dataland.com/api/swagger-ui/index.html#/meta-data-controller/getDataMetaInfo) enpoint can be used to identify the `DataTypeEnum` of the dataset which can e.g. be `sfdr`.
-1. A dataset can be retrieved with the corresponding `GET` endpoint for its framework.
+1. For datasets in both, `Pending` and `Accepted` status, the [`Get /datasets/{dataId}`](https://dataland.com/api/swagger-ui/index.html#/meta-data-controller/getDataMetaInfo) endpoint can be used to identify the `DataTypeEnum` of the dataset which can e.g. be `sfdr`.
+1. A data set can be retrieved with its framework's corresponding `GET` endpoint. E.g. [`GET /data/sfdr/{dataId}`](https://dataland.com/api/swagger-ui/index.html#/sfdr-data-controller/getCompanyAssociatedSfdrData) for a SFDR data set.
+
+## Downloading referenced documents
+
+In a data set, many data points will be accompanied by a data source. Taking this sample extract of a SFDR data set:
+```
+{
+  "companyId": "7475cfd8-4715-4495-bfcf-ae1bdaf92466",
+  "reportingPeriod": "2023",
+  "data": {
+    "general": {
+    },
+    "environmental": {
+      "greenhouseGasEmissions": {
+        "scope1GhgEmissionsInTonnes": {
+          "value": 1100,
+          "quality": "Reported",
+          "comment": "The company's greenhouse gas emissions for Scope 1 is 1,100 tons of CO2e in 2023.",
+          "dataSource": {
+            "page": 60,
+            "tagName": null,
+            "fileName": "YearlyReport.pdf",
+            "fileReference": "dfc3d090d4d1265f1b7dc41f52fdadf7b249af9fd852079936c4c830f4b91200"
+          }
+        }
+      }
+    },
+    "social": {
+    }
+  }
+}
+```
+
+## Creating a QA result
+
+
+## C
