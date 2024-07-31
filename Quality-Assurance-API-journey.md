@@ -9,7 +9,7 @@ The creation and upload of a data quality report is described in the following:
 Quality assurance can be performed for data sets in `QaStatus` `ACCEPTED` or `PENDING`.
 1. Datasets for which Quality Assurance is outstanding can be identified by using the [`GET /datasets`](https://test.dataland.com/qa/swagger-ui/index.html#/qa-controller/getUnreviewedDatasetsIds) endpoint of the [Dataland QA API](https://dataland.com/qa/swagger-ui/index.html#/). `Reviewer` rights are required to access these.
 1. An overview of datasets that are already accepted can be accessed through the [`GET /metadata`](https://dataland.com/api/swagger-ui/index.html#/meta-data-controller/getListOfDataMetaInfo) endpoint of the [Dataset API](https://dataland.com/api/swagger-ui/index.html#)
-1. For datasets in both, `Pending` and `Accepted` status, the [`Get /datasets/{dataId}`](https://dataland.com/api/swagger-ui/index.html#/meta-data-controller/getDataMetaInfo) endpoint can be used to identify the `DataTypeEnum` of the dataset which can e.g. be `sfdr`.
+1. For datasets in both, `PENDING` and `ACCEPTED` status, the [`Get /datasets/{dataId}`](https://dataland.com/api/swagger-ui/index.html#/meta-data-controller/getDataMetaInfo) endpoint can be used to identify the `DataTypeEnum` of the dataset which can e.g. be `sfdr`.
 1. A data set can be retrieved with its framework's corresponding `GET` endpoint. E.g. [`GET /data/sfdr/{dataId}`](https://dataland.com/api/swagger-ui/index.html#/sfdr-data-controller/getCompanyAssociatedSfdrData) for a SFDR data set.
 
 ## Downloading referenced documents
