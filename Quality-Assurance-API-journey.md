@@ -38,9 +38,11 @@ In a data set, many data points will be accompanied by a data source. Taking thi
 ```
 The value of 1'100 Tons of Co2e Scope 2 green house gas emissions should be validatable against page 60 of the document with reference `dfc3d090d4d1265f1b7dc41f52fdadf7b249af9fd852079936c4c830f4b91200`.
 
-With this reference, the document in question can be downloaded from the [`GET /{documentId}`](https://dataland.com/documents/swagger-ui/index.html#/document-controller/getDocument) of the [Document API](https://dataland.com/documents/swagger-ui/index.html#/)
+With this reference, the document in question can be downloaded from the [`GET /{documentId}`](https://dataland.com/documents/swagger-ui/index.html#/document-controller/getDocument) endpoint of the [Document API](https://dataland.com/documents/swagger-ui/index.html#/)
 
 ## Creating a QA result
+A QA re
 
-
-## C
+## Uploading a QA result
+>[!NOTE]
+>The description of how to upload a QA result will be added once the solution has been deployed
