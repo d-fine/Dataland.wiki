@@ -87,12 +87,12 @@ When creating a QA report, please follow these norms:
 ### QA Verdict
 The verdict field can be filled with the following values
 
-|Verdict value|meaning|
+|Verdict value|Meaning|
 |---|---|
-|QaAccepted|_Some or all_ of the fields of the data point were validated and no data quality issue was found|
-|QaInconclusive|For some of the fields for which QA has been attempted no clear verdict could be made. More details should be given in the `comment` field.|
-|QaRejected|_Some or all_ of the fields of the data point were validated and a data quality issue was found for any of the fields. If possible, the corrected value should be provided in the `correctedData`. If this is not possible the `comment` field should state why the data point was rejected|
-|QaNotAttempted|None of the fields of the data point were validated|
+|`QaAccepted`|_Some or all_ of the fields of the data point were validated and no data quality issue was found|
+|`QaInconclusive`|For some of the fields for which QA has been attempted no clear verdict could be made. More details should be given in the `comment` field.|
+|`QaRejected`|_Some or all_ of the fields of the data point were validated and a data quality issue was found for any of the fields. If possible, the corrected value should be provided in the `correctedData`. If this is not possible the `comment` field should state why the data point was rejected|
+|`QaNotAttempted`|None of the fields of the data point were validated|
 
 This does imply that a data point can be marked as `QaAccepted` even if not all fields were reviewed. E.g. if the QA does not check the quality field or the page field.
 
