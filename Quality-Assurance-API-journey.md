@@ -82,6 +82,7 @@ Generally, the Qa Report data model will mimic the framework data model but have
   }
 }
 ```
+If the quality assurer can't correct any values, the `correctedData` field should be left empty.
 
 ## QA Report Norms
 When creating a QA report, please follow these norms:
