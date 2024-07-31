@@ -1,3 +1,7 @@
+In Dataland, external contributors can support Quality Assurance by handing in so-called _Quality Assurance Reports_. Based on the quality assurance reports, data uploaders or Dataland itself can improve the quality of their data sets. The quality assurance reports are available to any Dataland user. Data quality reports will be displayed in the front end next to the data set itself. Generally, the company association of the provider of the data quality report will be visible.
+
+The creation of a data quality report has 4 steps which will be described in the following:
+
 ## Downloading a data set to perform QA
 
 Quality assurance can be performed for data sets in `QaStatus` `Accepted` or `Pending`.
@@ -45,4 +49,8 @@ A QA re
 
 ## Uploading a QA result
 >[!NOTE]
->The description of how to upload a QA result will be added once the solution has been deployed
+>The description for uploading a QA result will be added once the solution has been deployed.
+
+# Promoting a dataset from `PENDING` to `ACCEPTED`
+>[!NOTE]
+>The preconditions under which a data set will be moved from `PENDING` to `ACCEPTED` have not been determined yet.
