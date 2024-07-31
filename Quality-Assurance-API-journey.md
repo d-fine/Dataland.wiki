@@ -103,6 +103,6 @@ On Dataland Page Numbers are defined as the technical page number, i.e. the page
 >[!NOTE]
 >The description for uploading a QA result will be added once the solution has been deployed.
 
-# Promoting a dataset from `PENDING` to `ACCEPTED`
+## Promoting a dataset from `PENDING` to `ACCEPTED`
 >[!NOTE]
 >The preconditions under which a data set will be moved from `PENDING` to `ACCEPTED` have not been determined yet.
