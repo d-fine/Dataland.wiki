@@ -47,8 +47,45 @@ With this reference, the document in question can be downloaded from the [`GET /
 ## Creating a QA Report
 For each framework, a corresponding QA report data model will be created. The exact data model is still under development and the working version of the API and data model can be found in this [OpenApi `.json` file](https://raw.githubusercontent.com/d-fine/Dataland/DALA-4577_introduce_qa_reports_prototype/dataland-qa-service/qaServiceOpenApi.json).
 
-Generally, the Qa Report data model will mimic the framework data model but have a `comment`, `verdict`, and `correctedData` field for each data point. The `correctedData` field should still contain all values of the data point that were correct and have incorrect values corrected. E.g. in the example above, if the value of 1100 was correct but the page on which the information can be found was 62 instead of 60 the Qa Report should look as follows:
+Generally, the Qa Report data model will mimic the framework data model but have a `comment`, `verdict`, and `correctedData` field for each data point. The `correctedData` field should still contain all values of the data point that were correct and have incorrect values corrected. E.g. in the example above, if the value of 1100 was correct but the page on which the information can be found was 62 instead of 60 the QA Report should look as follows:
 
+```
+{
+  "companyId": "7475cfd8-4715-4495-bfcf-ae1bdaf92466",
+  "reportingPeriod": "2023",
+  "data": {
+    "general": {
+    },
+    "environmental": {
+      "greenhouseGasEmissions": {
+        "scope1GhgEmissionsInTonnes": {
+		  "comment": "The state page is incorrect",
+		  "verdict": "QaRejected",
+		  "correctedData": {
+            "value": 1100,
+            "quality": "Reported",
+            "comment": "The company's greenhouse gas emissions for Scope 1 is 1,100 tons of CO2e in 2023.",
+            "dataSource": {
+              "page": 62,
+              "tagName": null,
+              "fileName": "YearlyReport.pdf",
+              "fileReference": "dfc3d090d4d1265f1b7dc41f52fdadf7b249af9fd852079936c4c830f4b91200"
+            }
+		  }
+        }
+      }
+    },
+    "social": {
+    }
+  }
+}
+```
+
+## QA Report Norms
+When creating a QA report, please follow these norms:
+
+### Page Numbers
+On Dataland Page Numbers are defined as the technical page number, i.e. the page number entered at the top PDF Browser bar of e.g. an Adobe Acrobat Reader. This may deviate from the "human-readable" page which is displayed on the page itself.
 
 ## Uploading a QA result
 >[!NOTE]
