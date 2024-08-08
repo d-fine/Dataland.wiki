@@ -100,7 +100,7 @@ The verdict field can be filled with the following values
 This does imply that a data point can be marked as `QaAccepted` even if not all fields were reviewed. E.g. if the QA does not check the quality field or the page field.
 
 ### Page Numbers
-On Dataland Page Numbers are defined as the technical page number, i.e. the page number entered at the top PDF Browser bar of e.g. an Adobe Acrobat Reader. This may deviate from the "human-readable" page which is displayed on the page itself.
+On Dataland Page Numbers are defined as the n-th page of the document, i.e. the page number entered when looking at the PDF e.g. in the Chrome, Edge or Firefox Browser. This may deviate from the "human-readable" page which is displayed on the page itself. This may also deviate from the page displayed in Adobe Acrobat Reader as this may pick up specially defined pages such as Roman Numerals at the beginning of the document.
 
 ## Uploading a QA result
 >[!NOTE]
