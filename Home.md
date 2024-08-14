@@ -26,6 +26,8 @@ You can request data from multiple companies for multiple frameworks by providin
 
 Please note that after submitting a dataset, the data goes through an internal quality assurance process, before being released on the platform.
 
+For additional information regarding the quality buckets see the [Quality Buckets](https://github.com/d-fine/Dataland/wiki/Quality-Buckets) page.
+
 # Supported frameworks
 Dataland currently supports 6 frameworks, giving users the possibility to explore, download, request and upload data for these frameworks. New frameworks are being regularly added to the platform. If you would like to request the addition of a framework, please contact [erik.breen@dataland.com](erik.breen@dataland.com).
 
