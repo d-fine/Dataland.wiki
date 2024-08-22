@@ -22,3 +22,18 @@ Furthermore, a data point may be left blank alltogether. The meaning of the diff
 The decision tree for the data uploader is shown below:
  
 ![QualityBucketWorkflow](https://github.com/user-attachments/assets/b6f26ac0-139e-4ac2-a9ba-df3f9bfc1c51)
+
+## Examples and further comments
+> [!NOTE]
+> This section is currently a work in progress and it's contents will change in the future
+
+To make the meaning of the different quality buckets clearer, the following table contains example datapoins and further details.
+
+| Quality Bucket | Dataset  | Example Datapoint | Comment |
+|---|---|---|---|
+| Audited        | [adidas AG](https://dataland.com/companies/b74fe176-8886-4127-aa88-a45a32c386ac/frameworks/eutaxonomy-non-financials)                   | Total Amount                | The value can be found in the provided Annual Report. The consolidated Financial statements have been audited by KPMG, the report is included in the Annual Report.                                                                                                                                                                                                                                                                                            |
+| Reported       | [COMCAST CORPORATION](https://dataland.com/companies/f2218490-be2c-4f1e-8cbf-a1fc48d1e8cf/frameworks/sfdr)                              | Carbon Reduction Initiative | The company itself reports the existence of the initiative, but the report was not audited                                                                                                                                                                                                                                                                                                                                                                   |
+| Incomplete     |                                                                                                                                         |                             | For policies: When the topic of a policy is mentioned, but no specific policy is mentioned or provided, we consider this as Incomplete (no value).<br> For "collective" datapoints (e.g. EU Taxonomy): some values are provided, others are not.                                                                                                                                                                                                        |
+| Estimated      |                                                                                                                                         |                             | Either when certain assumptions go into determining the value (e.g., number of (fe)male board members if no genders are stated), or when a value is not explicitly stated but can be derived from provided information (e.g., non-renewable energy consumption = total energy consumption * [1 - renewable energy consumption percentage], currency conversions, etc.).                                                                                                                 |
+| No Data Found  |                                                                                                                                         |                             | Finding the data was attempted but not successful.|
+
