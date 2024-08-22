@@ -42,7 +42,7 @@ The EU Taxonomy regulation supports companies (both financial and non-financial)
 
 The Sustainable Finance Disclosure Regulation (SFDR) helps investors to properly assess how sustainability risks are integrated in the investment decision process.
 
-Please find the documentation for the SFDR framework [here](https://github.com/d-fine/Dataland/blob/main/documentation/frameworks/Dataland%20SFDR%20Data%20Framework%20v1_1.pdf).
+Please find the documentation for the SFDR framework [here](https://github.com/d-fine/Dataland/blob/main/documentation/frameworks/Dataland%20SFDR%20Data%20Framework%20v1_3.pdf).
 
 ## 3. German Supply Chain Due Diligence Act
 
