@@ -6,4 +6,4 @@
 
 [User documentation for EU Taxonomy for financial companies Framework](https://github.com/d-fine/Dataland/blob/main/documentation/frameworks/Dataland%20EU%20Taxonomy%20Data%20Framework%20FS%20v1_0.pdf)
 
-[User documentation for SFDR Framework](https://github.com/d-fine/Dataland/blob/main/documentation/frameworks/Dataland%20SFDR%20Data%20Framework%20v1_1.pdf)
+[User documentation for SFDR Framework](https://github.com/d-fine/Dataland/blob/main/documentation/frameworks/Dataland%20SFDR%20Data%20Framework%20v1_3.pdf)
