@@ -35,28 +35,28 @@ Dataland currently supports 6 frameworks, giving users the possibility to explor
 
 The EU Taxonomy regulation supports companies (both financial and non-financial) in capturing their environmentally sustainable economic activities.
 
-* Please find the documentation for the EU Taxonomy framework for **non-financial** companies [here](https://github.com/d-fine/Dataland/blob/main/documentation/frameworks/Dataland%20EU%20Taxonomy%20Data%20Framework%20IS%20v1_0.pdf).
-* Please find the documentation for the EU Taxonomy framework for **financial** companies [here](https://github.com/d-fine/Dataland/blob/main/documentation/frameworks/Dataland%20EU%20Taxonomy%20Data%20Framework%20FS%20v1_0.pdf).
+* Please find the documentation for the EU Taxonomy framework for **non-financial** companies [here](https://github.com/d-fine/Dataland/blob/main/documentation/frameworks/Dataland%20EU%20Taxonomy%20Data%20Framework%20IS.pdf).
+* Please find the documentation for the EU Taxonomy framework for **financial** companies [here](https://github.com/d-fine/Dataland/blob/main/documentation/frameworks/Dataland%20EU%20Taxonomy%20Data%20Framework%20FS.pdf).
 
 ## 2. Sustainable Finance Disclosure Regulation
 
 The Sustainable Finance Disclosure Regulation (SFDR) helps investors to properly assess how sustainability risks are integrated in the investment decision process.
 
-Please find the documentation for the SFDR framework [here](https://github.com/d-fine/Dataland/blob/main/documentation/frameworks/Dataland%20SFDR%20Data%20Framework%20v1_3.pdf).
+Please find the documentation for the SFDR framework [here](https://github.com/d-fine/Dataland/blob/main/documentation/frameworks/Dataland%20SFDR%20Data%20Framework.pdf).
 
 ## 3. German Supply Chain Due Diligence Act
 
 The _Lieferkettensorgfaltspflichtengesetz_ (LkSG) is a German law requiring companies to monitor human rights and environmental risks in their supply chains. 
 
-Please find the documentation for the LkSG framework [here](https://github.com/d-fine/Dataland/blob/main/documentation/frameworks/Dataland%20LkSG%20Data%20Framework%20v1_0.pdf).
+Please find the documentation for the LkSG framework [here](https://github.com/d-fine/Dataland/blob/main/documentation/frameworks/Dataland%20LkSG%20Data%20Framework.pdf).
 
 ## 4. Pathways to Paris
 
 The Pathways to Paris (PtP) framework was developed by WWF Germany and PwC Germany to capture companies’ progress on Paris-compatible transformation paths that are necessary to achieve the goals of the Paris climate protection agreement.
 
-Please visit [pathwaystoparis.com](https://pathwaystoparis.com/en/) for more information. You can also find the documentation for the PtP framework [here](https://github.com/d-fine/Dataland/blob/main/documentation/frameworks/Dataland%20PtP%20Data%20Framework%20v1_0.pdf).
+Please visit [pathwaystoparis.com](https://pathwaystoparis.com/en/) for more information. You can also find the documentation for the PtP framework [here](https://github.com/d-fine/Dataland/blob/main/documentation/frameworks/Dataland%20PtP%20Data%20Framework.pdf).
 
-## 5. Small and Medium-sized Entreprises
+## 5. Small and Medium-sized Enterprises
 
 This SME questionnaire has been developed in partnership with the State of Hessen and the chamber of commerce in Germany. It aims to help small and medium enterprises report on sustainability.
 
