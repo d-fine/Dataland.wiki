@@ -27,6 +27,7 @@ You can request data from multiple companies for multiple frameworks by providin
 Please note that after submitting a dataset, the data goes through an internal quality assurance process, before being released on the platform.
 
 For additional information regarding the quality buckets see the [Quality Buckets](https://github.com/d-fine/Dataland/wiki/Quality-Buckets) page.
+Note: When uploading data that allow for a comment, you are able to use Markdown formatting in these comments. An introductory guide for Markdown formatting can be found, e.g., here: [Markdown guide](https://www.markdownguide.org/getting-started/).
 
 # Supported frameworks
 Dataland currently supports 6 frameworks, giving users the possibility to explore, download, request and upload data for these frameworks. New frameworks are being regularly added to the platform. If you would like to request the addition of a framework, please contact [erik.breen@dataland.com](erik.breen@dataland.com).
