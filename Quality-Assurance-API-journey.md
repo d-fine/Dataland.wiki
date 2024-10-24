@@ -47,9 +47,11 @@ The value of 1'100 Tons of Co2e Scope 2 green house gas emissions should be vali
 With this reference, the document in question can be downloaded from the [`GET /{documentId}`](https://dataland.com/documents/swagger-ui/index.html#/document-controller/getDocument) endpoint of the [Document API](https://dataland.com/documents/swagger-ui/index.html#/).
 
 ## Creating a QA Report
-For each framework, a corresponding QA report data model will be created. The exact data model is still under development and the working version of the API and data model can be found in this [OpenApi `.json` file](https://raw.githubusercontent.com/d-fine/Dataland/DALA-4577_introduce_qa_reports_prototype/dataland-qa-service/qaServiceOpenApi.json).
+For each framework, a corresponding QA report exists. For each Framework a corresponding endpoint exists through with QAReports for the respective framework can be uploaded. Examples are:
+SFDR: https://dataland.com/qa/swagger-ui/index.html#/sfdr-data-qa-report-controller/postSfdrDataQaReport
+EU Taxonomy non-financials: https://dataland.com/qa/swagger-ui/index.html#/eutaxonomy-non-financials-data-qa-report-controller/postEutaxonomyNonFinancialsDataQaReport
 
-Generally, the Qa Report data model will mimic the framework data model but have a `comment`, `verdict`, and `correctedData` field for each data point. The `correctedData` field should still contain all values of the data point that were correct and have incorrect values corrected. E.g. in the example above, if the value of 1100 was correct but the page on which the information can be found was 62 instead of 60 the QA Report should look as follows:
+Generally, the Qa Report data model mimics the framework data model but have a `comment`, `verdict`, and `correctedData` field for each data point. The `correctedData` field should still contain all values of the data point that were correct and have incorrect values corrected. E.g. in the example above, if the value of 1100 was correct but the page on which the information can be found was 62 instead of 60 the QA Report should look as follows:
 
 ```
 {
@@ -101,10 +103,6 @@ This does imply that a data point can be marked as `QaAccepted` even if not all 
 
 ### Page Numbers
 On Dataland Page Numbers are defined as the n-th page of the document, i.e. the page number entered when looking at the PDF e.g. in the Chrome, Edge or Firefox Browser. This may deviate from the "human-readable" page which is displayed on the page itself. This may also deviate from the page displayed in Adobe Acrobat Reader as this may pick up specially defined pages such as Roman Numerals at the beginning of the document.
-
-## Uploading a QA result
->[!NOTE]
->The description for uploading a QA result will be added once the solution has been deployed.
 
 ## Promoting a dataset from `PENDING` to `ACCEPTED`
 >[!NOTE]
