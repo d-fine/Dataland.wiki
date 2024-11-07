@@ -1,1 +1,0 @@
-This field filled when the company does not report scope 2 emission according to the market-based and location-based method- 
