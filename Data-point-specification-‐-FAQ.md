@@ -31,20 +31,30 @@ metric tons
 * * Investments
 * * Downstream transportation and distribution
 * * Processing of sold products
-
-
 ### Unit
 metric tons 
 ### Observations 
 - Sometimes companies report in short tons
 - Sometimes the bots "convert" the reported data to metric tons although the reported data is already in metric tons. 
-
 ### Unanswered questions
 
+# 16 - Total Revenue
+### Specifications
+### Unit
+### Observations 
+### Unanswered questions
+
+# 18 - GHG intensity
+### Specifications
+### Unit
+Tons per million revenue. Revenue is in the local currency. 
+### Observations 
+### Unanswered questions
 
 # 50 - Non-Recycled Waste:
-###  **Specifications** 
+### Specifications
 ### Unit
+Metric tons
 ### Observations 
 ### Unanswered questions
 
