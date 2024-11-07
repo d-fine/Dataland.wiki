@@ -7,7 +7,37 @@ metric tons
 
 ### Observations 
 - Sometimes companies report in short tons
-- Sometimes the bots "convert" the reported data to metric tons athough the reported data is already in metric tons. 
+- Sometimes the bots "convert" the reported data to metric tons although the reported data is already in metric tons. 
+
+### Unanswered questions
+
+# 13.1 & 13.2 Scope 3 upstream and downstream GHG emissions
+### Specifications
+- Not all companies report upstream and downstream emissions
+- Upstream emission categories are generally
+* * Purchased goods and services
+* * Capital goods
+* * Fuel and energy-related activities
+* * Waste generated in operations
+* * Business travel
+* * Employee commuting
+* * Upstream leased assets
+* * Upstream transportation and distribution
+- Downstream emission categories are generally
+* * Use of sold products
+* * End-of-life treatment of sold products
+* * Leased assets
+* * Franchises
+* * Investments
+* * Downstream transportation and distribution
+* * Processing of sold products
+
+
+### Unit
+metric tons 
+### Observations 
+- Sometimes companies report in short tons
+- Sometimes the bots "convert" the reported data to metric tons although the reported data is already in metric tons. 
 
 ### Unanswered questions
 
