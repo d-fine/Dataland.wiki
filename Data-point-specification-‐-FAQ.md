@@ -1,22 +1,22 @@
 # 7 - Scope 2 GHG emissions
-##  **Specifications** 
+### Specifications
 - This field is filled when the company does not report scope 2 emissions as marked-based and location-based.
 
-## Unit
+### Unit
 metric tons 
 
-## Observations 
+### Observations 
 - Sometimes companies report in short tons
 - Sometimes the bots "convert" the reported data to metric tons athough the reported data is already in metric tons. 
 
-## Unanswered questions
+### Unanswered questions
 
 
 # 50 - Non-Recycled Waste:
-##  **Specifications** 
-## Unit
-## Observations 
-## Unanswered questions
+###  **Specifications** 
+### Unit
+### Observations 
+### Unanswered questions
 
 - What counts as "recycled waste". Some companies list "waste to landfill", "composted waste" and "recycled waste". Does "composted waste" count as "recycled"? The Dataland SFDR Framework states that "Non-recycled waste" means any waste not recycled within the meaning of ‘recycling’ in Article 3(17) of Directive 2008/98/EC. Article 3(17) of Directive 2008/98/EC: ‘recycling’ means any recovery operation by which waste materials are **reprocessed into products, materials or substances** whether for the original or other purposes. It includes the reprocessing of organic material but does not include energy recovery and the reprocessing into materials that are to be used as fuels or for backfilling operations.
 Composting waste could be interpreted as "reprocessed into substances". 
