@@ -11,7 +11,7 @@ metric tons
 
 ### Unanswered questions
 
-# 13.1 & 13.2 Scope 3 upstream and downstream GHG emissions
+# 13.1 & 13.2 - Scope 3 upstream and downstream GHG emissions
 ### Specifications
 - Not all companies report upstream and downstream emissions
 - Upstream emission categories are generally
