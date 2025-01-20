@@ -2,10 +2,17 @@
 ## Request priorities
 Each data request is given a priority based on the following criteria:
 * Urgent - Urgent requests that should be delivered asap
+* High - Request made by one member
+* Low - Request that has been made only once by a non-member
+
+Each data dataset (aggregated over all open requests) gets a priority based on the following criteria:
+* Urgent - Urgent requests that should be delivered asap
 * Very High - Request made by multiple members
 * High - Request made by one member
 * Normal - Request that has been made multiple times by non-members
 * Low - Request that has been made only once by a non-member
+
+Additionally, the priority "Baseline" exists for request that cover core datasets.
 
 ## How to mark a dataset as non-sourceable
 If you could not find any data for a request matching a specific company, framework, and reporting period, you may mark it as non-sourceable.
