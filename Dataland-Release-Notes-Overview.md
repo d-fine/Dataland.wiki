@@ -7,4 +7,4 @@ The current deployment cycle of Dataland, which started at the end of sprint 95,
   * The e-mail sent on the initial Test deployment of version `n.0` lists the merged tickets together with a short description for each. All API-breaking changes as well as changes to our Data Exporter are especially highlighted. If they are already available at that point, the Wiki page with detailed release notes for version `n.0` is also linked in that e-mail; otherwise, this is done in the later productive deployment e-mail.
   * The e-mail sent on productive deployment recaps the contents of the Test deployment e-mail and briefly describes the hotfixes (if any) including links to their release notes.
 
-See [here](https://github.com/d-fine/Dataland/wiki/Dataland-Release-Notes) for a tabular overview of all release notes for Dataland.
+See [here](https://github.com/d-fine/Dataland/wiki/Dataland-Release-Notes) for an overview of all release notes for Dataland.
