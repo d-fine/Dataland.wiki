@@ -1,0 +1,3 @@
+The following is a list of all published Dataland release notes, from latest to oldest:
+
+* [Release notes for v95.0](https://github.com/d-fine/Dataland/wiki/Dataland-v95.0:-Release-Notes)
