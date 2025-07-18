@@ -12,7 +12,8 @@ Currently, the effect of activating monitoring for a portfolio is that for all c
 
 Users can now add a company to their portfolios directly from the company overview page. By clicking the new “+ Add to a portfolio” button, you can select one or multiple portfolios and confirm your selection.
 
-<img width="900" height="430" alt="image" src="https://github.com/user-attachments/assets/b5225d8e-f937-4bb1-857d-4512f5790c8f" />
+<img width="1902" height="908" alt="468046938-b5225d8e-f937-4bb1-857d-4512f5790c8f" src="https://github.com/user-attachments/assets/02d0b98d-ebcb-416d-a096-5cebf51548a8" />
+
 
 ## DALA-5870: Remove some frameworks (API-impact)
 
