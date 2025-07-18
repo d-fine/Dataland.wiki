@@ -2,7 +2,7 @@
 
 Member users can now activate continuous monitoring for their portfolios. It is activated per portfolio using the new "EDIT MONITORING" button located on the right above the list of companies in the currently selected portfolio on the "MY PORTFOLIOS" page, see the following screenshot.
 
-<img width="900" height="500" alt="Screenshot 2025-07-18 135134" src="https://github.com/user-attachments/assets/1e07370a-854e-45e5-b282-e23f84723d24" />
+<img width="900" height="500" alt="Screenshot 2025-07-18 135134" src="https://github.com/user-attachments/assets/6ebd523a-6c63-42f4-a340-2fe4da1d7cca" />
 
 As a member user, clicking on this button opens a new window (modal) where a starting reporting period (year) and the monitored frameworks can be chosen. "SFDR" is for monitoring of the SFDR framework only, while "EU Taxonomy" is for monitoring of the frameworks "EU Taxonomy for Financial Companies", "EU Taxonomy for Non-Financial Companies" and "EU Taxonomy Nuclear and Gas".
 
