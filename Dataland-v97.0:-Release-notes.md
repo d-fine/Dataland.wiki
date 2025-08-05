@@ -1,4 +1,4 @@
-## DALA-3674: PrimeVue breaking update
+## DALA-3674: Update Dataland frontend to use PrimeVue 4
 
 We updated our Component Library PrimeVue from version 3 to version 4. This introduced a change in our frontend styling, but the functionality of the Dataland webpage should have stayed the same more or less.
 
