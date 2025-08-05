@@ -1,3 +1,7 @@
+## DALA-3674: PrimeVue breaking update
+
+We updated our Component Library PrimeVue from version 3 to version 4. This introduced a change in our frontend styling, but the functionality of the Dataland webpage should have stayed the same more or less.
+
 ## DALA-6090: Data export: Column order (API-impact)
 Previously, columns were inconsistently ordered. E.g., if entries had missing values, subsequent entries with complete data would have incorrectly positioned columns. Therefore we fixed inconsistent column ordering in portfolio and company exports when components have multiple properties (e.g., currency fields with value and currency columns) by adding ordered schemas to the specification service.
 For this a new endpoint was introduced: GET/{frameworkSpecificationId}/resolved-schema, which returns the complete schema with all component structures resolved to their primitive types, including the correct column ordering for multi-property components like currencies. Additionally the export service was updated in order to make use of the schema definitions for the correct export:
