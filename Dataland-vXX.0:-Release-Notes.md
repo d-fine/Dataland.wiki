@@ -1,1 +1,0 @@
-For full release note of v97.1 see here: https://github.com/d-fine/Dataland/wiki/Dataland-v97.1:-Release-Notes
