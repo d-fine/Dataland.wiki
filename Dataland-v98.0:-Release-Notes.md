@@ -1,2 +1,0 @@
-## DALA-6083: Improve user experience for creating a portfolio
-Invalid identifiers are now clearly displayed below the input field in a labeled “Invalid Identifiers” section. It also clarifies that the invalid entries remain in the input box above. This provides users with immediate feedback when creating or editing a portfolio.
