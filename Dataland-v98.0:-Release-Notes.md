@@ -2,7 +2,7 @@
 
 Members of a company now see an additional Users tab on the Company Overview page of their own company. This tab lists all other Dataland members of that company. For companies you’re not a member of, the Company Overview remains unchanged.
 
-## DALA-6142: Add "Help" Support Button (API-impact)
+## DALA-6142: Add "Help" Support Button
 
 The modal that opens when creating or editing a portfolio now has a Get-help button. The button opens another modal where a user can enter a message to dataland, e.g. requesting help finding company identifiers for companies they would like to add to their portfolio. An internal e-mail is then sent to the dataland inbox.
 
