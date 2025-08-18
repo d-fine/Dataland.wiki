@@ -1,6 +1,6 @@
 ## DALA-3874: Create "Company Users" page
 
-Members of a company now see an additional Users tab on the Company Overview page of their own company. This tab lists all other Dataland members of that company. For companies you’re not a member of, the Company Overview remains unchanged.
+Members of a company now see an additional Users tab on the Company Overview page of their own company. This tab lists all other Dataland members of that company. For companies you’re not a member of, the Company Overview remains unchanged. This is a first step in a series of changes enabling members to autonomously manage accounts associated with their company.
 
 ## DALA-6142: "Help" Button for portfolio creation
 
