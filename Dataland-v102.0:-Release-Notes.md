@@ -70,3 +70,8 @@ As part of DALA-6294 and DALA-6295, several endpoints were implemented in the ne
   * `POST /data-sourcing/requests/bulk`: Used to create a bulk of data requests of the new kind at once. Same access rights as the previous endpoint.
   * `GET /data-sourcing/requests/{dataRequestId}`: Retrieve a data request of the new kind by its ID. Can be used by any registered user querying one of their own request IDs.
   * `GET /data-sourcing/requests/{dataRequestId}/history`: Retrieve a list of `StoredDataRequest` objects representing the history of the request with the given ID. Can be used by any registered user querying one of their own request IDs.
+
+
+# Hotfixes associated with this release
+
+* **Hotfix v102.1** [Release notes for v102.1](https://github.com/d-fine/DatalandInternal/wiki/Dataland-v102.1:-Release-Notes)
