@@ -74,4 +74,4 @@ As part of DALA-6294 and DALA-6295, several endpoints were implemented in the ne
 
 # Hotfixes associated with this release
 
-* **Hotfix v102.1** [Release notes for v102.1](https://github.com/d-fine/DatalandInternal/wiki/Dataland-v102.1:-Release-Notes)
+* **Hotfix v102.1** [Release notes for v102.1](https://github.com/d-fine/Dataland/wiki/Dataland-v102.1:-Release-Notes)
