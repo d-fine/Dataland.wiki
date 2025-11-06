@@ -40,7 +40,7 @@ There are two types of auto-generated e-mails sent to Dataland users:
 Users can control whether they want to be informed immediately at request-level. For more details on this and the different kinds of notification e-mails, see [here](https://github.com/d-fine/Dataland/wiki/Detailed-information-on-user-emails).
 
 # Supported frameworks
-Dataland currently supports 4 frameworks, giving users the possibility to explore, download, request and upload data for these frameworks. New frameworks are being regularly added to the platform. If you would like to request the addition of a framework, please contact [erik.breen@dataland.com](erik.breen@dataland.com).
+Dataland currently supports 4 frameworks, giving users the possibility to explore, download, request and upload data for these frameworks. New frameworks are being regularly added to the platform. If you would like to request the addition of a framework, please contact [moritz.kiese@dataland.com](moritz.kiese@dataland.com).
 
 ## 1. EU Taxonomy 
 
