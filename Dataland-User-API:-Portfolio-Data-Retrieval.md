@@ -72,9 +72,11 @@ Portfolios can contain multiple companies and can be monitored across frameworks
     "vsme"
   ]
 }
+```
 
 Response Example:
 
+```json
 {
   "portfolioId": "6cfaf4d9-3db9-45f1-9568-fa70bb1d0822",
   "portfolioName": "My Portfolio",
@@ -98,6 +100,7 @@ Response Example:
     "vsme"
   ]
 }
+```
 
 2. Retrieving Portfolio Data
 
@@ -117,6 +120,7 @@ Purpose: Update portfolio details (name, companies, monitoring settings).
 
 Example Request:
 
+```json
 {
   "portfolioName": "Updated Portfolio Name",
   "companyIds": [
@@ -126,6 +130,7 @@ Example Request:
   "isMonitored": true,
   "monitoredFrameworks": ["sfdr", "eutaxonomy-financials"]
 }
+```
 
 Response: Returns the updated portfolio object.
 4. Best Practices
