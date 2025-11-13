@@ -15,15 +15,10 @@ Portfolios in Dataland are identified by unique IDs and can be associated with L
 ```json
 
 {
-  "portfolioId": "1e63a842-1e65-43ed-b78a-5e7cec155c28",
   "portfolioName": "My Portfolio",
-  "userId": "1e63a842-1e65-43ed-b78a-5e7cec155c28",
-  "creationTimestamp": 1751291891271,
-  "lastUpdateTimestamp": 1751291891271,
   "companyIds": [
-    "c9710c7b-9cd6-446b-85b0-3773d2aceb48"
+    "e716b566-c308-45c6-88be-b4d317a4fe93"
   ],
-  "isMonitored": true,
   "monitoredFrameworks": [
     "sfdr"
   ]
