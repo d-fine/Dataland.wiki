@@ -10,7 +10,7 @@ Portfolios in Dataland are identified by unique IDs and can be associated with L
 ### Typical Workflow
 1. Creating a Portfolio
 - Use POST /portfolios/ to create a new portfolio
-- Payload: Portfolio data in JSON format, example:
+-- Payload: Portfolio data in JSON format, example:
 
 ```json
 
