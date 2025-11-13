@@ -10,7 +10,7 @@ Portfolios in Dataland are identified by unique IDs and can be associated with L
 ### Typical Workflow
 1. Creating a Portfolio
 - Use POST /portfolios/ to create a new portfolio
--- Payload: Portfolio data in JSON format, example:
+- Payload: Portfolio data in JSON format, example:
 
 ```json
 
@@ -31,6 +31,27 @@ Portfolios in Dataland are identified by unique IDs and can be associated with L
 
 ```
 - Response: Portfolio object with its unique ID
+
+```json
+{
+  "portfolioId": "1fa47734-6d15-4e7e-82e0-abef2a1e28f9",
+  "portfolioName": "My third Portfolio",
+  "userId": "136a9394-4873-4a61-a25b-65b1e8e7cc2f",
+  "creationTimestamp": 1763053632546,
+  "lastUpdateTimestamp": 1763053632546,
+  "companyIds": [
+    "f16a12ff-714c-4dd1-b141-eb8b0355c833",
+    "724c44b8-c3c1-4cc2-93f9-09945b39df6c",
+    "e716b566-c308-45c6-88be-b4d317a4fe93",
+    "f0125488-d080-43df-9ebe-d3bdb96d12f2",
+    "bbfc5d81-0d28-4e8e-a357-ba4c0f1d4a4b"
+  ],
+  "isMonitored": true,
+  "monitoredFrameworks": [
+    "sfdr"
+  ]
+}
+```
 
 2. Apply Montoring
 - Use PATCH /portfolios/{portfolioId}/monitoring
