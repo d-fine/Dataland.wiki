@@ -17,7 +17,7 @@ Portfolios in Dataland are identified by unique IDs and can be associated with L
 {
   "portfolioName": "My Portfolio",
   "companyIds": [
-    "e716b566-c308-45c6-88be-b4d317a4fe93"
+    "549300JSX0Z4CW0V5023", "L47NHHI0Z9X22DV46U41", "7LTWFZYICNSX8D621K86", "TSI2PJM6EPETEQ4X1U25", "5299005A2ZEP6AP7KM81"
   ],
   "monitoredFrameworks": [
     "sfdr"
