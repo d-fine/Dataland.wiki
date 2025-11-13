@@ -6,7 +6,7 @@ External developers can access portfolio data on Dataland via the **User API**. 
 
 ## Base Information
 
-- **Base URL:** [https://test.dataland.com/users/swagger-ui/index.html](https://test.dataland.com/users/swagger-ui/index.html)  
+- **Base URL:** [https://dataland.com/users/swagger-ui/index.html](https://test.dataland.com/users/swagger-ui/index.html)  
 - **Authentication:** API key required in request headers:  
 
 Authorization: ApiKey <YOUR_API_KEY>
