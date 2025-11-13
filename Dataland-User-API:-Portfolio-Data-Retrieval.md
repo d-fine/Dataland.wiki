@@ -25,7 +25,13 @@ Portfolios in Dataland are identified by unique IDs and can be associated with L
   ],
   "isMonitored": true,
   "monitoredFrameworks": [
-    "sfdr"
+    "sfdr", 
+    "eutaxonomy-financials",
+    "eutaxonomy-non-financials",
+    "nuclear-and-gas",
+    "lksg",
+    "pcaf"
+    "vsme"
   ]
 }
 
@@ -48,7 +54,13 @@ Portfolios in Dataland are identified by unique IDs and can be associated with L
   ],
   "isMonitored": true,
   "monitoredFrameworks": [
-    "sfdr"
+    "sfdr", 
+    "eutaxonomy-financials",
+    "eutaxonomy-non-financials",
+    "nuclear-and-gas",
+    "lksg",
+    "pcaf"
+    "vsme"
   ]
 }
 ```
