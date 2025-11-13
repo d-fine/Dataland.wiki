@@ -15,7 +15,7 @@ Portfolios in Dataland are identified by unique IDs and can be associated with L
 ```json
 
 {
-  "portfolioName": "My second Portfolio",
+  "portfolioName": "My Portfolio",
   "companyIds": [
    "e716b566-c308-45c6-88be-b4d317a4fe93", 
     "724c44b8-c3c1-4cc2-93f9-09945b39df6c", 
@@ -34,9 +34,9 @@ Portfolios in Dataland are identified by unique IDs and can be associated with L
 
 ```json
 {
-  "portfolioId": "1fa47734-6d15-4e7e-82e0-abef2a1e28f9",
-  "portfolioName": "My third Portfolio",
-  "userId": "136a9394-4873-4a61-a25b-65b1e8e7cc2f",
+  "portfolioId": "6cfaf4d9-3db9-45f1-9568-fa70bb1d0822",
+  "portfolioName": "My Portfolio",
+  "userId": "45be1c42-ed79-46f8-b34b-555ba70d8e9b",
   "creationTimestamp": 1763053632546,
   "lastUpdateTimestamp": 1763053632546,
   "companyIds": [
