@@ -18,7 +18,7 @@ Authorization: ApiKey <YOUR_API_KEY>
 
 - All endpoints can be used by a member of a company **without uploader or admin rights**.  
 - No raw datasets are downloaded; the API provides the **most up-to-date combined data** from datasets and data points.  
-- **Target audience:** Developers unfamiliar with Dataland API or internal processes.  
+- **Target audience:** Developers of integration partners who want to manage portfolios on behalf of their customers.  
 
 ---
 
