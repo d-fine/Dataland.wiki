@@ -15,18 +15,20 @@ Portfolios in Dataland are identified by unique IDs and can be associated with L
 ```json
 
 {
-  "portfolioName": "My Portfolio",
+  "portfolioName": "My second Portfolio",
   "companyIds": [
-    "549300JSX0Z4CW0V5023", 
-    "L47NHHI0Z9X22DV46U41", 
-    "7LTWFZYICNSX8D621K86", 
-    "TSI2PJM6EPETEQ4X1U25", 
-    "5299005A2ZEP6AP7KM81"
+   "e716b566-c308-45c6-88be-b4d317a4fe93", 
+    "724c44b8-c3c1-4cc2-93f9-09945b39df6c", 
+    "bbfc5d81-0d28-4e8e-a357-ba4c0f1d4a4b", 
+    "f16a12ff-714c-4dd1-b141-eb8b0355c833", 
+    "f0125488-d080-43df-9ebe-d3bdb96d12f2"
   ],
+  "isMonitored": true,
   "monitoredFrameworks": [
     "sfdr"
   ]
 }
+
 ```
 - Response: Portfolio object with its unique ID
 
