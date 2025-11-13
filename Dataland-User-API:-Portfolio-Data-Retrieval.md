@@ -66,7 +66,8 @@ Portfolios in Dataland are identified by unique IDs and can be associated with L
 ```
 
 2. Apply Montoring
-- Use PATCH /portfolios/{portfolioId}/monitoring
+- Applying monitoring can either be achieved with the parameter "isMonitored" in POST /portfolios/ as shown above, or by using 
+PATCH /portfolios{portfolioId}/monitoring
 - Payload: Monitoring patch data
 - Response: Updated portfolio object
 
