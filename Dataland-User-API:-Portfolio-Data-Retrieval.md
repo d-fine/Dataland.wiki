@@ -12,7 +12,7 @@ Portfolios in Dataland are identified by unique IDs and can be associated with L
 - Use POST /portfolios/ to create a new portfolio
 - Payload: Portfolio data in JSON format, example:
 
-```
+```json
 
 {
   "portfolioId": "1e63a842-1e65-43ed-b78a-5e7cec155c28",
@@ -28,7 +28,7 @@ Portfolios in Dataland are identified by unique IDs and can be associated with L
     "sfdr"
   ]
 }
-```json
+```
 - Response: Portfolio object with its unique ID
 
 2. Apply Montoring
