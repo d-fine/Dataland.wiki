@@ -2,22 +2,43 @@
 
 External developers can access portfolio data on Dataland via the **User API**. This API allows creating, updating, monitoring, and retrieving portfolio structures. Access is secured via **API key authentication**.
 
+---
+
 ## Base Information
 
 - **Base URL:** [https://test.dataland.com/users/swagger-ui/index.html](https://test.dataland.com/users/swagger-ui/index.html)  
-- **Authentication:** API key required in request headers. Include the key as:  
+- **Authentication:** API key required in request headers:  
 
 Authorization: ApiKey <YOUR_API_KEY>
 
 
 ---
 
+## Aspects
+
+- All endpoints can be used by a member of a company **without uploader or admin rights**.  
+- No raw datasets are downloaded; the API provides the **most up-to-date combined data** from datasets and data points.  
+- **Target audience:** Developers unfamiliar with Dataland API or internal processes.  
+
+---
+
 ## Portfolio Structures
 
-Portfolios in Dataland are identified by **unique IDs** and can be associated with **LEIs (Legal Entity Identifiers)**. Portfolios can contain multiple companies and can be monitored across frameworks.
+Portfolios are identified by **unique IDs** and can be associated with **LEIs (Legal Entity Identifiers)** or other common identifiers.  
+Portfolios can contain multiple companies and can be monitored across frameworks.
 
 **Monitored frameworks include:**  
 `sfdr`, `eutaxonomy-financials`, `eutaxonomy-non-financials`, `nuclear-and-gas`, `lksg`, `pcaf`, `vsme`.
+
+---
+
+## Portfolio Updating & Creation
+
+- **Check existing portfolios:** Retrieve portfolio names to verify if the client already has a portfolio for a given purpose.  
+  - If yes: Use the **portfolio ID** and update via `PUT`.  
+  - If no: Create a new portfolio using `POST`.  
+- **Monitoring:** Ensure that monitoring is activated and set for the correct data type (`sfdr`, `eu taxonomy`, or both).  
+- Portfolios can be created or updated using **LEIs or other common identifiers**.  
 
 ---
 
@@ -26,7 +47,7 @@ Portfolios in Dataland are identified by **unique IDs** and can be associated wi
 ### 1. Creating a Monitored Portfolio
 
 **Endpoint:** `POST /portfolios/`  
-**Purpose:** Create a new portfolio and optionally enable monitoring for specific frameworks.
+**Purpose:** Create a new portfolio and enable monitoring for selected frameworks.
 
 **Request Payload Example:**
 
@@ -80,19 +101,19 @@ Response Example:
 
 2. Retrieving Portfolio Data
 
-    Latest Data for a Portfolio: GET /portfolios/{portfolioId}/
-    Retrieves the latest snapshot of a portfolio with all associated companies and monitoring data.
+    Latest Portfolio Data: GET /portfolios/{portfolioId}/
+    Returns the latest snapshot with all associated companies and monitoring data.
 
     Enriched Portfolio Data: GET /portfolios/{portfolioId}/enriched-portfolio
-    Returns portfolio data enriched with framework-specific insights, such as ESG metrics or taxonomy scores.
+    Returns framework-specific insights such as ESG metrics or taxonomy scores.
 
-    All Portfolios for the Current User: GET /portfolios/
+    All Portfolios for the User: GET /portfolios/
     Lists all portfolios created by the authenticated user.
 
 3. Updating a Portfolio
 
 Endpoint: PUT /portfolios/{portfolioId}/
-Purpose: Update portfolio details, such as portfolio name, company list, or monitoring settings.
+Purpose: Update portfolio details (name, companies, monitoring settings).
 
 Example Request:
 
@@ -102,18 +123,18 @@ Example Request:
     "f16a12ff-714c-4dd1-b141-eb8b0355c833",
     "724c44b8-c3c1-4cc2-93f9-09945b39df6c"
   ],
-  "isMonitored": false,
-  "monitoredFrameworks": []
+  "isMonitored": true,
+  "monitoredFrameworks": ["sfdr", "eutaxonomy-financials"]
 }
 
 Response: Returns the updated portfolio object.
 4. Best Practices
 
-    Always validate company IDs before adding them to a portfolio.
+    Validate company IDs before adding them to a portfolio.
 
-    Use enriched portfolio endpoints for monitoring frameworks to get the latest ESG and compliance metrics.
+    Use enriched portfolio endpoints for monitoring frameworks to get the latest compliance metrics.
 
-    Keep monitoring enabled for portfolios you actively track to ensure automatic updates from Dataland.
+    Keep monitoring enabled for actively tracked portfolios.
 
     Respect API rate limits to avoid throttling.
 
@@ -123,18 +144,20 @@ Response: Returns the updated portfolio object.
 
     404 Not Found: Portfolio or company ID does not exist.
 
-    400 Bad Request: Invalid request payload. Always verify JSON structure.
+    400 Bad Request: Invalid request payload.
 
     429 Too Many Requests: Exceeded API rate limits. Retry after cooldown.
 
 6. Recommended Workflow
 
-    Create portfolio via POST /portfolios/.
+    Check if a portfolio exists by name using GET /portfolios/.
 
-    Retrieve initial portfolio data via GET /portfolios/{portfolioId}/.
+    If exists, update portfolio via PUT /portfolios/{portfolioId}/.
 
-    Monitor and enrich portfolio data for compliance metrics via /enriched-portfolio.
+    If not, create a new portfolio using POST /portfolios/.
 
-    Update portfolios as needed using PUT /portfolios/{portfolioId}/.
+    Ensure monitoring is active and configured for the correct framework(s).
 
-    Regularly poll or use webhook notifications (if supported) to track changes in monitored frameworks.
+    Retrieve portfolio data via GET /portfolios/{portfolioId}/ or /enriched-portfolio.
+
+    Repeat updates or monitoring as required.
