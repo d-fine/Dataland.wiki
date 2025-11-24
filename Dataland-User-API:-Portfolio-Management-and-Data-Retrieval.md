@@ -1,18 +1,15 @@
-## Note: The data retrieval for the latest data described in this documentation will only become available after the deployment of Dataland version 106 December 5.
-
-External developers can create portfolios on Dataland and download the latest data for the companies they are associated with. Created portfolios are visible to the user and are also displayed on the front end at dataland.com/portfolios if they are logged in to their account. Portfolios can be created by any user without uploader or admin rights using the **User API** ([documentation](https://dataland.com/users/swagger-ui/index.html))
+Any Dataland user can create and edit portfolios via the Dataland website dataland.com/portfolios and download the latest data for the associated companies. The same functionality is available via API using an API-key associated with the corresponding user account. Portfolios can be created and edited via the **User API** ([documentation](https://dataland.com/users/swagger-ui/index.html)). All changes made via API are also visible to the logged in user in the Dataland frontend.
 
 In addition to portfolio creation, users can download the latest data for the companies in their portfolios according to a specified framework, allowing them to access up-to-date company data for analysis, reporting, or integration with other tools.
 
 ## Portfolio Structures
 
-Portfolios on Dataland contain multiple companies and can be monitored across frameworks.
-Portfolios are identified by **portfolioId**s on Dataland while companies are associated with a **companyId** but can be also be identified with **a LEI or an ISIN**. 
+Portfolios on Dataland contain multiple companies and frameworks. They can be set to "monitored" if the user belongs to a company that is a Dataland member. Portfolios are identified by **portfolioId**s on Dataland while companies are associated with **companyId**s but can be also be identified with their corresponding **LEI or ISIN**. 
 
 ### Monitored frameworks
-The portfolio functionality allows to monitor companies for given frameworks. Once a portfolio is monitored requests are automatically triggered for a given reporting period falling into a given time window. 
+A portfolio can be set to "monitored" for a set of given frameworks. Once a portfolio is "monitored" data requests will be automatically triggered for the contained companies and associated frameworks depending on the expected publication date of new relevant reports.
 
-Monitored frameworks are:
+Frameworks that can be monitored are:
 
 - SFDR (Data Type Enum: sfdr)
 - EU Taxonomy (which includes EU Taxonomy (Non-) Financials and Nuclear and Gas) (Data Type Enums: eutaxonomy-financials, eutaxonomy-non-financials, nuclear-and-gas)
@@ -27,7 +24,7 @@ If monitoring is activated for EU Taxonomy, requests are created depending on th
 
 **Purpose:** All portfolios for the currently logged-in user are retrieved.
 
-If a portfolio already exists, its ID (for further operations) can be fetched via this endpoint. Then the associated information is given, e. g.:
+All currently existing portfolios and their corresponding ID (for further operations) can be fetched via this endpoint. The associated information is given, e. g.:
 
 ```json
 [
@@ -47,9 +44,9 @@ If a portfolio already exists, its ID (for further operations) can be fetched vi
   }
 ]
 ```
-By using the portfolio ID, external developers can update an existing portfolio instead of creating a new one. This is important to avoid duplicate portfolios and to ensure that the portfolio always reflects the latest definitions and data selections from the integration partner’s application.
+By using the portfolio ID, external developers may update an existing portfolio instead of creating a new one. This is important to avoid duplicate portfolios and to ensure that the portfolios always reflects the latest definitions and data selections from the integration partner’s application.
 
-The replacePortfolio (PUT /portfolios/{portfolioId}/) endpoint allows developers to completely replace an existing portfolio, including:
+The replacePortfolio (`PUT /portfolios/{portfolioId}` ([PUT portfolios](https://test.dataland.com/users/swagger-ui/index.html#/portfolio-controller/replacePortfolio))) endpoint allows developers to completely replace an existing portfolio, including:
 
 - Portfolio name
 - Associated company IDs
@@ -62,7 +59,7 @@ The replacePortfolio (PUT /portfolios/{portfolioId}/) endpoint allows developers
 
 **Purpose:** Create a new portfolio and enable monitoring for selected frameworks.
 
-**Access:** While any user on Dataland can create portfolios, the Monitoring feature can only be used by users with an assigned role in a company which is a Member on Dataland.
+**Access:** While any user on Dataland can create portfolios, the monitoring feature can only be used by users associated with Dataland member companies.
 
 **Request Payload Example:**
 
@@ -106,29 +103,23 @@ Response Example:
 }
 ```
 
-### 3. Data Retrieval via the Dataland User API
+### 3. Data Retrieval via the Dataland API
 
-The **Data Retrieval** section explains how external integration partners can fetch the most up-to-date company data through the Dataland User API.  
-Each framework provides a dedicated **GET endpoint** that returns the latest combined dataset for a given company.
+The **Data Retrieval** section explains how external integration partners can fetch the most up-to-date company data through the Dataland API.  
+Each framework provides a dedicated **GET endpoint** that returns the latest avalable set of data for a given company.
 
 All retrieval endpoints follow this pattern:
-`GET /data/{framework}/latest?companyId={companyId}` on [Data API](https://test.dataland.com/api/swagger-ui/index.html#/).
-All responses contain the most recent data.
+`GET /data/{framework}/latest?identifier={identifier}` on [Data API](https://test.dataland.com/api/swagger-ui/index.html#/).
+The response contains the most recent data for the latest reporting period of the given company. Which reporting period that is, is also contained in the response.
 
-Please note that data retrieval works on a per-company basis. In order to extract data for a portfolio, you need to loop over its companies via any identifier known to Dataland.
-
-**Request Payload Example:**
-
-```json
-q6ELDkki1D4MeDsGcNDM
-```
+Please note that data retrieval works on a per-company basis. In order to extract all data for a given portfolio, you need to loop over its companies via any identifier known to Dataland.
 
 **Response Example**:
 
 ```json
 {
   "companyId": "0cb28ab5-4d5f-4211-8ae2-bb47e18a6986",
-  "reportingPeriod": "2021",
+  "reportingPeriod": "2024",
   "data": {
     "general": {
       "general": {
