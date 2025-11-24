@@ -6,7 +6,7 @@ Welcome to the Dataland wiki!
 
 # Use the API
 - [Use the API](Use-the-API)
-- [Portfolio management and data retrieval](Portfolio-Management-and-Data-Retrieval)
+- [Portfolio management and data retrieval](https://github.com/d-fine/Dataland/wiki/Dataland-User-API:-Portfolio-Management-and-Data-Retrieval)
 # Use the UI
 The user interface of [dataland.com](https://dataland.com/) allows you to perform the following actions:
 1. Explore data
