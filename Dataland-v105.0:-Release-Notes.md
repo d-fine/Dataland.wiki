@@ -10,7 +10,7 @@ This ticket introduced a new service called Accounting Service. It serves to kee
 
 Document metadata can now be edited directly in the frontend, making it easier to keep information accurate and up to date. The uploader of the document will see an edit option in the document details and can adjust fields such as publication date and document type using a user-friendly form. Changes are saved immediately, streamlining metadata maintenance without relying on the API.
 
-<img width="319" height="293" alt="The new modal to edit document details" src="https://github.com/user-attachments/assets/988ef441-a7b0-4e90-a6d8-b089e292adbc" />
+<img width="319" height="293" alt="testDeployment_Image1" src="https://github.com/user-attachments/assets/b00290e6-ac6f-4690-b6e5-c13dc7fe0a8b" />
 
 ## DALA-6594: Support Integration Partners
 
