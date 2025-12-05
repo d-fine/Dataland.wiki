@@ -20,7 +20,7 @@ If monitoring is activated for EU Taxonomy, requests are created depending on th
 
 ### 1. Retrieve existing portfolios
 
-**Endpoint:** `GET /portfolios/` ([GET portfolios](https://test.dataland.com/users/swagger-ui/index.html#/portfolio-controller/getAllPortfoliosForCurrentUser))  
+**Endpoint:** `GET /portfolios/` ([GET portfolios](https://dataland.com/users/swagger-ui/index.html#/portfolio-controller/getAllPortfoliosForCurrentUser))  
 
 **Purpose:** All portfolios for the currently logged-in user are retrieved.
 
@@ -46,7 +46,7 @@ All currently existing portfolios and their corresponding ID (for further operat
 ```
 By using the portfolio ID, external developers may update an existing portfolio instead of creating a new one. This is important to avoid duplicate portfolios and to ensure that the portfolios always reflects the latest definitions and data selections from the integration partner’s application.
 
-The replacePortfolio (`PUT /portfolios/{portfolioId}` ([PUT portfolios](https://test.dataland.com/users/swagger-ui/index.html#/portfolio-controller/replacePortfolio))) endpoint allows developers to completely replace an existing portfolio, including:
+The replacePortfolio (`PUT /portfolios/{portfolioId}` ([PUT portfolios](https://dataland.com/users/swagger-ui/index.html#/portfolio-controller/replacePortfolio))) endpoint allows developers to completely replace an existing portfolio, including:
 
 - Portfolio name
 - Associated company IDs
@@ -55,7 +55,7 @@ The replacePortfolio (`PUT /portfolios/{portfolioId}` ([PUT portfolios](https://
 
 ### 2. Creating a Monitored Portfolio
 
-**Endpoint:**  `POST /portfolios/` ([POST portfolios](https://test.dataland.com/users/swagger-ui/index.html#/portfolio-controller/createPortfolio))
+**Endpoint:**  `POST /portfolios/` ([POST portfolios](https://dataland.com/users/swagger-ui/index.html#/portfolio-controller/createPortfolio))
 
 **Purpose:** Create a new portfolio and enable monitoring for selected frameworks.
 
@@ -109,7 +109,7 @@ The **Data Retrieval** section explains how external integration partners can fe
 Each framework provides a dedicated **GET endpoint** that returns the latest avalable set of data for a given company.
 
 All retrieval endpoints follow this pattern:
-`GET /data/{framework}/latest?identifier={identifier}` on [Data API](https://test.dataland.com/api/swagger-ui/index.html#/).
+`GET /data/{framework}/latest?identifier={identifier}` on [Data API](https://dataland.com/api/swagger-ui/index.html#/).
 The response contains the most recent data for the latest reporting period of the given company. Which reporting period that is, is also contained in the response.
 
 Please note that data retrieval works on a per-company basis. In order to extract all data for a given portfolio, you need to loop over its companies via any identifier known to Dataland.
