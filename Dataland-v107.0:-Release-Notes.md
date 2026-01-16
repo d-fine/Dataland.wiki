@@ -16,10 +16,6 @@ Please Note: This feature is currently in an early access phase and is restricte
 
 The Fiscal Year End field in the company object has been simplified by removing the unused year component and representing it as a string in dd-MMM format (e.g. 31-Mar) instead of a date. Backend entities, DTOs, validation, and database schema have been updated accordingly.
 
-## DALA-6672: Eu-Taxonomy Nuclear And Gas will be ignored by the Accounting Service
-
-Requests for the Eu-Taxonomy Nuclear And Gas framework will be ignored by the accounting service. Therefore no bills will be created by those requests.
-
 # Noteworthy API changes in v107.0
 
 ## DALA-6312
