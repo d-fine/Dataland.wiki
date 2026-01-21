@@ -24,10 +24,10 @@ Alternatively, a data point may be left entirely blank, meaning no value or qual
 ---
 
 ### Q2: When is a value ambiguous?  
-**A2:** A value can be ambiguous for three main reasons:  
+**A2:** A value can be ambiguous for three main reasons:
 1. From the information available, it is unclear if the value fits the definition of the field precisely.  
-2. There are two or more conflicting values derived from the document.  
-3. There is an incompleteness of information—some necessary information to confirm the value with certainty is missing from the documents.  
+2. There are two or more conflicting values derived from the document. For numerical values, conflicting means that the values are deviating more than just because of rounding.
+3. There is an incompleteness of information—some necessary information to confirm the value with certainty is missing from the documents.
 *(See examples 4 and 5)* 
 
 ---
