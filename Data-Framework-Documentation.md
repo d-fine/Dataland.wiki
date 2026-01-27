@@ -1,8 +1,8 @@
-[User documentation for EU Taxonomy for financial companies Framework](https://github.com/d-fine/Dataland/blob/main/documentation/frameworks/Dataland%20EU%20Taxonomy%20Data%20Framework%20FS.pdf)
+[Specification of the EU Taxonomy for financial companies Framework](https://github.com/d-fine/Dataland/blob/main/dataland-framework-toolbox/inputs/eu-taxonomy-financials/eu-taxonomy-financials.csv)
 
-[User documentation for EU Taxonomy for non-financial companies Framework](https://github.com/d-fine/Dataland/blob/main/documentation/frameworks/Dataland%20EU%20Taxonomy%20Data%20Framework%20IS.pdf)
+[Specification of the EU Taxonomy for non-financial companies Framework](https://github.com/d-fine/Dataland/blob/main/dataland-framework-toolbox/inputs/euTaxonomyNonFinancials/EutaxonomyNonFinancials.csv)
 
-[User documentation for SFDR Framework](https://github.com/d-fine/Dataland/blob/main/documentation/frameworks/Dataland%20SFDR%20Data%20Framework.pdf)
+[Specification of the SFDR Framework](https://github.com/d-fine/Dataland/blob/main/dataland-framework-toolbox/inputs/sfdr/sfdr.csv)
 
-[User documentation for LkSG Lieferkettensorgfaltspflichten Gesetz Framework](https://github.com/d-fine/Dataland/blob/main/documentation/frameworks/Dataland%20LkSG%20Data%20Framework.pdf)
+[Specification of the LkSG Lieferkettensorgfaltspflichten Gesetz Framework](https://github.com/d-fine/Dataland/blob/main/dataland-framework-toolbox/inputs/lksg/lksg.csv)
 
