@@ -36,6 +36,4 @@ The framework documentation has been updated to reduce maintenance effort and im
      A URL for querying the status of the data preparation process is returned.
   2. Once the data preparation process is finished, the file can be obtained by querying the new endpoint `...`.
 
-* DALA-6414
-
-Three endpoints are moved from the request controller to the enhanced-request controller. Most notably, the endpoint that returns requests by users is now available via `GET` `data-sourcing/enhanced-requests` and returns additional information about the data sourcing object attached to the request.
+* DALA-6414: Three endpoints are moved from the request controller to the enhanced-request controller. Most notably, the endpoint that returns requests by users is now available via `GET` `data-sourcing/enhanced-requests` and returns additional information about the data sourcing object attached to the request.
