@@ -1,6 +1,6 @@
 ## DALA-6852: Add dataset review controller in QA-Service
 
-New Object has been added to the QA-Service. This object will be used to guide the user through a dataset review on Dataland.
+A new object has been added to the QA-Service. This object will be used to guide the user through a dataset review on Dataland.
 
 ## DALA-6662: Prevent automatic changes of the request state for withdrawn requests
 
