@@ -1,10 +1,10 @@
-## DALA-6662: Prevent automatic changes of the request state for withdrawn requests
-
-When a dataSourcingObject associated to a withdrawn request is set to a final state (e.g., `Done `or `NonSourceable`), the requestState was previously automatically changed to `Processed`. This is no longer the case, withdrawn requests stay in state `Withdrawn`.
-
 ## DALA-6852: Add dataset review controller in QA-Service
 
 New Object has been added to the QA-Service. This object will be used to guide the user through a dataset review on Dataland.
+
+## DALA-6662: Prevent automatic changes of the request state for withdrawn requests
+
+When a dataSourcingObject associated to a withdrawn request is set to a final state (e.g., `Done `or `NonSourceable`), the requestState was previously automatically changed to `Processed`. This is no longer the case, withdrawn requests stay in state `Withdrawn`.
 
 # Noteworthy API changes in v110.
 
