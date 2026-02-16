@@ -4,9 +4,9 @@ A new object has been added to the QA-Service. This object will be used to guide
 
 ## DALA-6662: Prevent automatic changes of the request state for withdrawn requests
 
-When a dataSourcingObject associated to a withdrawn request is set to a final state (e.g., `Done `or `NonSourceable`), the requestState was previously automatically changed to `Processed`. This is no longer the case, withdrawn requests stay in state `Withdrawn`.
+When a `dataSourcingObject` associated to a withdrawn request is set to a final state (e.g., `Done` or `NonSourceable`), the `requestState` was previously automatically changed to `Processed`. This is no longer the case, withdrawn requests stay in state `Withdrawn`.
 
 # Noteworthy API changes in v110.
 
 * DALA-6852:
-Eight new API-endpoints have been included, 1 POST, 2 GET, and 5 PATCH endpoints. Thost endpoints are located in a seperate controller in the QA-Service under the /dataset-review-controller/ path.
+Eight new API-endpoints have been included, one POST, two GET, and five PATCH endpoints. Those endpoints are located in a seperate controller in the QA-Service under the /dataset-review-controller/ path.
