@@ -1,6 +1,6 @@
 [Specification of the EU Taxonomy for financial companies Framework](https://github.com/d-fine/Dataland/blob/main/dataland-framework-toolbox/inputs/eu-taxonomy-financials/eu-taxonomy-financials.csv)
 
-[Specification of the EU Taxonomy for financial companies (2026/73) Framework](https://github.com/d-fine/Dataland/blob/main/dataland-framework-toolbox/inputs/eu-taxonomy-financials-2026-73/eutaxonomy-financials-2026-73.csv)
+[Specification of the EU Taxonomy for financial companies (2026/73) Framework](https://github.com/d-fine/Dataland/blob/main/dataland-framework-toolbox/inputs/eutaxonomy-financials-2026-73/eutaxonomy-financials-2026-73.csv)
 
 [Specification of the EU Taxonomy for non-financial companies Framework](https://github.com/d-fine/Dataland/blob/main/dataland-framework-toolbox/inputs/euTaxonomyNonFinancials/EutaxonomyNonFinancials.csv)
 
