@@ -4,6 +4,8 @@
 
 [Specification of the EU Taxonomy for non-financial companies Framework](https://github.com/d-fine/Dataland/blob/main/dataland-framework-toolbox/inputs/euTaxonomyNonFinancials/EutaxonomyNonFinancials.csv)
 
+[Specification of the EU Taxonomy for non-financial companies (2026/73) Framework](https://github.com/d-fine/Dataland/blob/main/dataland-framework-toolbox/inputs/eutaxonomy-non-financials-2026-73/eutaxonomy-non-financials-2026-73.csv)
+
 [Specification of the EU Taxonomy Nuclear & Gas Framework](https://github.com/d-fine/Dataland/blob/main/dataland-framework-toolbox/inputs/nuclear-and-gas/nuclear-and-gas.csv)
 
 [Specification of the SFDR Framework](https://github.com/d-fine/Dataland/blob/main/dataland-framework-toolbox/inputs/sfdr/sfdr.csv)
