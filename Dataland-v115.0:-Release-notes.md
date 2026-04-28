@@ -8,4 +8,4 @@ Implementation of a new non-sourceability process that allows the quality assura
 
 ## DALA-7163: Optimization of QA page data retrieval
 
-Optimization of sql queries for a faster data retrieval on the QA page, avoiding time outs.
+Optimization of sql queries for a faster data retrieval on the QA page to avoiding timeouts.
