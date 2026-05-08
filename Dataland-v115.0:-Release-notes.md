@@ -5,7 +5,3 @@ Implemented a redesigned homepage (Home, About, Product and others) with updated
 ## DALA-6700: Implemented new non-sourceability process
 
 Implementation of a new non-sourceability process that allows the quality assurance team to review and judge non-sourceability requests.
-
-## DALA-7163: Optimization of QA page data retrieval
-
-Optimization of sql queries for a faster data retrieval on the QA page to avoid timeouts.
