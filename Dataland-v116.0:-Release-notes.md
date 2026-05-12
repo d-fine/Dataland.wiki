@@ -1,11 +1,11 @@
 ## DALA-7065: QARG Precheck Warnings
 
-Implemented warning messages that indicate the presence of duplicated datasets, missing requests, and a missing company sector while reviewing datasets.
+As part of our quality assurance workflow, we added warning messages that indicate the presence of duplicated datasets, missing requests, and a missing company sector while reviewing datasets. Thus improving speed and accuracy of our internal quality assurance. 
 
 
 ## DALA-7067: QA-UI E2E-Test
 
-Added an additional e2e-test that checks if the data is correctly stored and visible on dataland.
+Again, as part of our new quality assurance workflow, we have added a complete e2e-test which guarantees stability and reliability going forward. 
 
 
 ## DALA-7131: Reordering of Fields in EU Taxo Financials
@@ -21,13 +21,3 @@ The user can now choose from all relevant company-related documents in the custo
 ## DALA-7164: Fixes in EU Taxo NF 2026 Data Model
 
 A revision to the newly introduced EU Taxonomy Non Financials 2026 data model has been made. These include visual and contextual improvements, as well as minor restructuring. 
-
-
-## DALA-7252: Finished Review cannot be submitted
-
-Fixed problems with the submission of finished reviews.
-
-
-## DALA-7282: Datapoints do not go live after finished
-
-Fixed problems with missing datapoints that were provided during the review.
