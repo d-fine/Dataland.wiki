@@ -1,0 +1,5 @@
+## DALA-6985: Support for calculated fields
+Some KPIs can be calculated based on other input KPIs. This is particularly relevant with the introduction of the new EU Taxonomy. We introduced a calculation-feature that takes existing data on Dataland as input and calculates missing KPIs on the fly. Whenever a user requests data (via API or frontend UI), the database is searched for KPIs that are not available but can be calculated. If the required sources are available, the missing KPI is calculated and the requested data is automatically augmented.
+
+For full transparency, comments are added to the calculated KPIs indicating the respective sources and method of calculation. No user action is needed. The calculated fields will be delivered automatically when requesting data.
+The feature is rule-based and hence easily extensible for future needs. For now, eleven rules were implemented for the new EU taxonomy financials framework.
