@@ -7,7 +7,7 @@ If a company explicitly discloses a KPI that is part of the **EU Taxonomy Non-Fi
 The data points in the **EU Taxonomy Non-Financials (2020/852)** framework are grouped into four categories based on how they relate to the **EU Taxonomy Non-Financials (2026/73)** framework.
 
 General information on the mapping between EU Taxonomy frameworks on Dataland is available here: [Mapping between EU‐Taxonomy Frameworks on Dataland
-](https://github.com/d-fine/DatalandQARG/wiki/Mapping-between-EU%E2%80%90Taxonomy-Frameworks-on-Dataland)
+](https://github.com/d-fine/Dataland/wiki/Mapping-between-EU%E2%80%90Taxonomy-Frameworks-on-Dataland)
 
 ## 1. Shared Data Points
 
@@ -17,7 +17,7 @@ These data points are used in both frameworks without any change in meaning or u
 
 These data points do not exist directly in the **EU Taxonomy Non-Financials (2026/73)** framework but can be calculated from existing data points in that framework.
 
-The calculation logic for these data points is provided for each respective data point in the [List of data points in EU Taxonomy Non-Financials (2020/852)](https://github.com/d-fine/DatalandQARG/wiki/Mapping-to-EU-Taxonomy-Non%E2%80%90Financials-%282020-852%29-Framework/#list-of-data-points-in-eu-taxonomy-non-financials-2020852).
+The calculation logic for these data points is provided for each respective data point in the [List of data points in EU Taxonomy Non-Financials (2020/852)](https://github.com/d-fine/Dataland/wiki/Mapping-to-EU-Taxonomy-Non%E2%80%90Financials-%282020-852%29-Framework/#list-of-data-points-in-eu-taxonomy-non-financials-2020852).
 
 ### Mapping to Non-Aligned Activities *(not yet implemented)*
 
@@ -67,7 +67,7 @@ Each activity has the following properties, which are mapped as described below:
 
 These data points already existed in the **EU Taxonomy Non-Financials (2020/852)** framework and were updated in line with the new templates. Updates may affect the data point’s name, category, subcategory, tooltip, and export alias.
 
-For each updated data point, the corresponding data point in the **EU Taxonomy Non-Financials (2026/73)** framework is provided in the [List of data points in EU Taxonomy Non-Financials (2020/852)](https://github.com/d-fine/DatalandQARG/wiki/Mapping-to-EU-Taxonomy-Non%E2%80%90Financials-%282020-852%29-Framework/#list-of-data-points-in-eu-taxonomy-non-financials-2020852).
+For each updated data point, the corresponding data point in the **EU Taxonomy Non-Financials (2026/73)** framework is provided in the [List of data points in EU Taxonomy Non-Financials (2020/852)](https://github.com/d-fine/Dataland/wiki/Mapping-to-EU-Taxonomy-Non%E2%80%90Financials-%282020-852%29-Framework/#list-of-data-points-in-eu-taxonomy-non-financials-2020852).
 
 ## 4. Legacy Data Points
 
