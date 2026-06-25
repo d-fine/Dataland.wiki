@@ -13,7 +13,7 @@ General information on the mapping between EU Taxonomy frameworks on Dataland is
 
 These data points are used in both frameworks without any change in meaning or usage.
 
-## 2. Calculated Data Points *(not yet implemented)*
+## 2. Calculated Data Points *(not yet implemented for EU Taxonomy Financials (2020/852) - Expected implementation date: mid-August)*
 
 These data points do not exist directly in the **EU Taxonomy Financials (2026/73)** framework but can be calculated from data points available in that framework.
 
