@@ -7,7 +7,7 @@ If a company explicitly discloses KPIs that are part of the **EU Taxonomy Financ
 The data points in the **EU Taxonomy Financials (2020/852)** framework are grouped into four categories based on how they relate to the **EU Taxonomy Financials (2026/73)** framework.
 
 General information on the mapping between EU Taxonomy frameworks on Dataland is available here: [Mapping between EU‐Taxonomy Frameworks on Dataland
-](https://github.com/d-fine/DatalandQARG/wiki/Mapping-between-EU%E2%80%90Taxonomy-Frameworks-on-Dataland)
+](https://github.com/d-fine/Dataland/wiki/Mapping-between-EU%E2%80%90Taxonomy-Frameworks-on-Dataland)
 
 ## 1. Shared Data Points
 
@@ -17,13 +17,13 @@ These data points are used in both frameworks without any change in meaning or u
 
 These data points do not exist directly in the **EU Taxonomy Financials (2026/73)** framework but can be calculated from data points available in that framework.
 
-The calculation logic for these data points is provided for each respective data point in the [List of Data Points in EU Taxonomy Financials (2020/852)](https://github.com/d-fine/DatalandQARG/wiki/Mapping-to-EU-Taxonomy-Financials-%282020-852%29-Framework/#list-of-data-points-in-eu-taxonomy-financials-2020852).
+The calculation logic for these data points is provided for each respective data point in the [List of Data Points in EU Taxonomy Financials (2020/852)](https://github.com/d-fine/Dataland/wiki/Mapping-to-EU-Taxonomy-Financials-%282020-852%29-Framework/#list-of-data-points-in-eu-taxonomy-financials-2020852).
 
 ## 3. Updated Data Points
 
 These data points already existed in the **EU Taxonomy Financials (2020/852)** framework and were updated in line with the new templates. Updates may affect the data point’s name, category, subcategory, tooltip, and export alias.
 
-For each updated data point, the corresponding data point in the **EU Taxonomy Financials (2026/73)** framework is provided in the [List of Data Points in EU Taxonomy Financials (2020/852)](https://github.com/d-fine/DatalandQARG/wiki/Mapping-to-EU-Taxonomy-Financials-%282020-852%29-Framework/#list-of-data-points-in-eu-taxonomy-financials-2020852).
+For each updated data point, the corresponding data point in the **EU Taxonomy Financials (2026/73)** framework is provided in the [List of Data Points in EU Taxonomy Financials (2020/852)](https://github.com/d-fine/Dataland/wiki/Mapping-to-EU-Taxonomy-Financials-%282020-852%29-Framework/#list-of-data-points-in-eu-taxonomy-financials-2020852).
 
 ## 4. Legacy Data Points Exclusive to EU Taxonomy Financials (2020/852)
 
