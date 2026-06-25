@@ -24,7 +24,7 @@ As additional features for the EU Taxonomy frameworks are still being planned, f
 
 The following four pages describe the mapping at data point level:
 
-- [Mapping to EU Taxonomy Financials (2020/852) Framework](https://github.com/d-fine/DatalandQARG/wiki/Mapping-to-EU-Taxonomy-Financials-(2020-852)-Framework)
-- [Mapping to EU Taxonomy Financials (2026/73) Framework](https://github.com/d-fine/DatalandQARG/wiki/Mapping-to-EU-Taxonomy-Financials-(2026-73)-Framework)
-- [Mapping to EU Taxonomy Non-Financials (2020/852) Framework](https://github.com/d-fine/DatalandQARG/wiki/Mapping-to-EU-Taxonomy-Non%E2%80%90Financials-(2020-852)-Framework)
-- [Mapping to EU Taxonomy Non-Financials (2026/73) Framework](https://github.com/d-fine/DatalandQARG/wiki/Mapping-to-EU-Taxonomy-Non%E2%80%90Financials-(2026-73)-Framework)
+- [Mapping to EU Taxonomy Financials (2020/852) Framework](https://github.com/d-fine/Dataland/wiki/Mapping-to-EU-Taxonomy-Financials-(2020-852)-Framework)
+- [Mapping to EU Taxonomy Financials (2026/73) Framework](https://github.com/d-fine/Dataland/wiki/Mapping-to-EU-Taxonomy-Financials-(2026-73)-Framework)
+- [Mapping to EU Taxonomy Non-Financials (2020/852) Framework](https://github.com/d-fine/Dataland/wiki/Mapping-to-EU-Taxonomy-Non%E2%80%90Financials-(2020-852)-Framework)
+- [Mapping to EU Taxonomy Non-Financials (2026/73) Framework](https://github.com/d-fine/Dataland/wiki/Mapping-to-EU-Taxonomy-Non%E2%80%90Financials-(2026-73)-Framework)
