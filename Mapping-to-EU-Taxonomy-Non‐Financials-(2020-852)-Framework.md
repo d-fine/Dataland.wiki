@@ -13,13 +13,13 @@ General information on the mapping between EU Taxonomy frameworks on Dataland is
 
 These data points are used in both frameworks without any change in meaning or usage.
 
-## 2. Calculated Data Points *(not yet implemented)*
+## 2. Calculated Data Points *(not yet implemented for EU Taxonomy Non-Financials (2020/852) - Expected implementation date: mid-August)*
 
 These data points do not exist directly in the **EU Taxonomy Non-Financials (2026/73)** framework but can be calculated from existing data points in that framework.
 
 The calculation logic for these data points is provided for each respective data point in the [List of data points in EU Taxonomy Non-Financials (2020/852)](https://github.com/d-fine/Dataland/wiki/Mapping-to-EU-Taxonomy-Non%E2%80%90Financials-%282020-852%29-Framework/#list-of-data-points-in-eu-taxonomy-non-financials-2020852).
 
-### Mapping to Non-Aligned Activities *(not yet implemented)*
+### Mapping to Non-Aligned Activities *(not yet implemented for EU Taxonomy Non-Financials (2020/852) - Expected implementation date: mid-August)*
 
 The data point **Non-Aligned Activities** contains a list of activities. These activities are mapped from the **Eligible or Aligned Activities** section of the **EU Taxonomy Non-Financials (2026/73)** framework.
 
@@ -33,7 +33,7 @@ Each activity has the following properties, which are mapped as described below:
 | KPI (%) | Eligible or Aligned Activities – Eligible KPI (%) |
 
 
-### Mapping to Aligned Activities *(not yet implemented)*
+### Mapping to Aligned Activities *(not yet implemented for EU Taxonomy Non-Financials (2020/852) - Expected implementation date: mid-August)*
 
 The data point **Aligned Activities** contains a list of activities. These activities are mapped from the **Eligible or Aligned Activities** section of the **EU Taxonomy Non-Financials (2026/73)** framework.
 
