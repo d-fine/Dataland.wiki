@@ -7,19 +7,19 @@ If a company explicitly discloses a KPI that is part of the **EU Taxonomy Non-Fi
 The data points in the **EU Taxonomy Non-Financials (2026/73)** framework are grouped into five categories based on how they relate to the **EU Taxonomy Non-Financials (2020/852)** framework.
 
 General information on the mapping between EU Taxonomy frameworks on Dataland is available here: [Mapping between EU‐Taxonomy Frameworks on Dataland
-](https://github.com/d-fine/DatalandQARG/wiki/Mapping-between-EU%E2%80%90Taxonomy-Frameworks-on-Dataland)
+](https://github.com/d-fine/Dataland/wiki/Mapping-between-EU%E2%80%90Taxonomy-Frameworks-on-Dataland)
 
 ## 1. Shared Data Points
 
 These data points are used in both frameworks without any change in meaning or usage.
 
-## 2. Calculated Data Points *(not yet implemented)*
+## 2. Calculated Data Points *(not yet implemented for EU Taxonomy Non-Financials (2026/73) - Expected implementation date: mid-August)*
 
 These data points do not exist directly in the **EU Taxonomy Non-Financials (2020/852)** framework but can be calculated from existing data points in that framework.
 
-The calculation logic for these data points is provided for each respective data point in the [List of Data Points in EU Taxonomy Non-Financials (2026/73)](https://github.com/d-fine/DatalandQARG/wiki/Mapping-to-EU-Taxonomy-Non%E2%80%90Financials-%282026-73%29-Framework/#list-of-data-points-in-eu-taxonomy-non-financials-202673).
+The calculation logic for these data points is provided for each respective data point in the [List of Data Points in EU Taxonomy Non-Financials (2026/73)](https://github.com/d-fine/Dataland/wiki/Mapping-to-EU-Taxonomy-Non%E2%80%90Financials-%282026-73%29-Framework/#list-of-data-points-in-eu-taxonomy-non-financials-202673).
 
-### Mapping to Eligible or Aligned Activities *(not yet implemented)*
+### Mapping to Eligible or Aligned Activities *(not yet implemented for EU Taxonomy Non-Financials (2026/73) - Expected implementation date: mid-August)*
 
 The data point **Eligible or Aligned Activities** contains a list of activities. These activities are mapped from the **Non-Aligned Activities** and **Aligned Activities** sections of the **EU Taxonomy Non-Financials (2020/852)** framework.
 
@@ -45,9 +45,9 @@ Each activity contains the following properties, which are mapped as described b
 
 These data points already existed in the **EU Taxonomy Non-Financials (2020/852)** framework and were updated in line with the new templates. Updates may affect the data point’s name, category, subcategory, tooltip, and export alias.
 
-For each updated data point, the corresponding data point in the **EU Taxonomy Non-Financials (2020/852)** framework is provided in the [List of Data Points in EU Taxonomy Non-Financials (2026/73)](https://github.com/d-fine/DatalandQARG/wiki/Mapping-to-EU-Taxonomy-Non%E2%80%90Financials-%282026-73%29-Framework/#list-of-data-points-in-eu-taxonomy-non-financials-202673).
+For each updated data point, the corresponding data point in the **EU Taxonomy Non-Financials (2020/852)** framework is provided in the [List of Data Points in EU Taxonomy Non-Financials (2026/73)](https://github.com/d-fine/Dataland/wiki/Mapping-to-EU-Taxonomy-Non%E2%80%90Financials-%282026-73%29-Framework/#list-of-data-points-in-eu-taxonomy-non-financials-202673).
 
-## 4. New Data Points Related to Nuclear and Gas Activities (N&G) *(not yet implemented)*
+## 4. New Data Points Related to Nuclear and Gas Activities (N&G) *(not yet implemented for EU Taxonomy Non-Financials (2026/73) - Expected implementation date: mid-August)*
 
 These data points do not exist in the **EU Taxonomy Non-Financials (2020/852)** framework or in the **EU Taxonomy Nuclear and Gas** framework as standalone fields. However, they are related to data points from the **EU Taxonomy Nuclear and Gas** framework.
 
