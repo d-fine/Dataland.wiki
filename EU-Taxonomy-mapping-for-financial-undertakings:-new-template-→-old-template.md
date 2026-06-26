@@ -5,7 +5,7 @@ This page describes the mapping from the new EU Taxonomy Financials template int
 The data points in the **EU Taxonomy Financials** framework are grouped into four categories based on how they relate to the **EU Taxonomy Financials (2026/73)** framework:
 1. Unchanged Data Points
 2. Calculated Data Points
-3. Data Points with minor changes
+3. Data Points with Minor Changes
 4. Legacy Data Points Exclusive to EU Taxonomy Financials
 
 General information on the mapping between old and new EU Taxonomy templates on Dataland is available here: [Mapping between old and new EU Taxonomy templates on Dataland](https://github.com/d-fine/Dataland/wiki/Mapping-between-old-and-new-EU-Taxonomy-templates-on-Dataland)
@@ -20,7 +20,7 @@ These data points do not exist directly in the **EU Taxonomy Financials (2026/73
 
 The calculation logic for these data points is provided for each respective data point in the [List of Data Points in EU Taxonomy Financials](https://github.com/d-fine/Dataland/wiki/EU-Taxonomy-mapping-for-financial-undertakings%3A-new-template-%E2%86%92-old-template/_edit#list-of-data-points-in-eu-taxonomy-financials).
 
-## 3. Data Points with minor changes
+## 3. Data Points with Minor Changes
 
 These data points already existed in the **EU Taxonomy Financials** framework and were updated in line with the new templates. Updates may affect the data point’s name, category, subcategory, tooltip, and export alias.
 
