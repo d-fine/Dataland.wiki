@@ -2,7 +2,7 @@
 
 This page describes the mapping from the old EU Taxonomy Financials template introduced by Regulation (EU) 2020/852 to Dataland’s new EU Taxonomy Financials (2026/73) framework based on Regulation (EU) 2026/73.
 
-The data points in the **EU Taxonomy Financials (2026/73)** framework are grouped into five categories based on how they relate to the **EU Taxonomy Financials** framework:
+The data points in the **EU Taxonomy Financials (2026/73)** framework are grouped into five categories based on how they relate to the old **EU Taxonomy Financials** framework:
 1. Unchanged Data Points
 2. Calculated Data Points
 3. Data Points with Minor Changes
@@ -30,7 +30,7 @@ For each updated data point, the corresponding data point in the **EU Taxonomy F
 
 ## 4. New Data Points Related to Nuclear and Gas Activities (N&G) Exclusive to EU Taxonomy Financials (2026/73)
 
-These data points do not exist in the **EU Taxonomy Financials** framework or in the **EU Taxonomy Nuclear and Gas** framework as standalone fields. However, they are related to data points in the **EU Taxonomy Nuclear and Gas** framework.
+These data points do not exist in the old **EU Taxonomy Financials** framework or in the **EU Taxonomy Nuclear and Gas** framework as standalone fields. However, they are related to data points in the **EU Taxonomy Nuclear and Gas** framework.
 
 ## 5. New Data Points Exclusive to EU Taxonomy Financials (2026/73)
 
