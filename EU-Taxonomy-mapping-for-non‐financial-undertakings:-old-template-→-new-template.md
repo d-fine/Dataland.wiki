@@ -17,13 +17,13 @@ These data points are used in both frameworks without any change in meaning or u
 
 ## 2. Calculated Data Points *(not yet implemented for EU Taxonomy Non-Financials (2026/73) - Expected implementation date: mid-August)*
 
-These data points do not exist directly in the old **EU Taxonomy Non-Financials** framework but can be calculated from existing data points in that framework.
+These data points do not exist directly in the **EU Taxonomy Non-Financials** framework but can be calculated from existing data points in that framework.
 
 The calculation logic for these data points is provided for each respective data point in the [List of Data Points in EU Taxonomy Non-Financials (2026/73)](https://github.com/d-fine/Dataland/wiki/EU-Taxonomy-mapping-for-non%E2%80%90financial-undertakings:-old-template-%E2%86%92-new-template#list-of-data-points-in-eu-taxonomy-non-financials-202673).
 
 ### Mapping to Eligible or Aligned Activities *(not yet implemented for EU Taxonomy Non-Financials (2026/73) - Expected implementation date: mid-August)*
 
-The data point **Eligible or Aligned Activities** contains a list of activities. These activities are mapped from the **Non-Aligned Activities** and **Aligned Activities** sections of the old **EU Taxonomy Non-Financials** framework.
+The data point **Eligible or Aligned Activities** contains a list of activities. These activities are mapped from the **Non-Aligned Activities** and **Aligned Activities** sections of the **EU Taxonomy Non-Financials** framework.
 
 Each activity contains the following properties, which are mapped as described below:
 
@@ -45,9 +45,9 @@ Each activity contains the following properties, which are mapped as described b
 
 ## 3. Data Points with Minor Changes
 
-These data points already existed in the old **EU Taxonomy Non-Financials** framework and were updated in line with the new templates. Updates may affect the data point’s name, category, subcategory, tooltip, and export alias.
+These data points already existed in the **EU Taxonomy Non-Financials** framework and were updated in line with the new templates. Updates may affect the data point’s name, category, subcategory, tooltip, and export alias.
 
-For each updated data point, the corresponding data point in the old **EU Taxonomy Non-Financials** framework is provided in the [List of Data Points in EU Taxonomy Non-Financials (2026/73)](https://github.com/d-fine/Dataland/wiki/EU-Taxonomy-mapping-for-non%E2%80%90financial-undertakings:-old-template-%E2%86%92-new-template#list-of-data-points-in-eu-taxonomy-non-financials-202673).
+For each updated data point, the corresponding data point in the **EU Taxonomy Non-Financials** framework is provided in the [List of Data Points in EU Taxonomy Non-Financials (2026/73)](https://github.com/d-fine/Dataland/wiki/EU-Taxonomy-mapping-for-non%E2%80%90financial-undertakings:-old-template-%E2%86%92-new-template#list-of-data-points-in-eu-taxonomy-non-financials-202673).
 
 ## 4. New Data Points Related to Nuclear and Gas Activities (N&G) Exclusive to EU Taxonomy Non-Financials (2026/73) *(not yet implemented for EU Taxonomy Non-Financials (2026/73) - Expected implementation date: mid-August)*
 
