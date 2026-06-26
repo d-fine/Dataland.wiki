@@ -18,7 +18,7 @@ These data points are used in both frameworks without any change in meaning or u
 
 These data points do not exist directly in the **EU Taxonomy Non-Financials (2026/73)** framework but can be calculated from existing data points in that framework.
 
-The calculation logic for these data points is provided for each respective data point in the [List of data points in EU Taxonomy Non-Financials (2020/852)](https://github.com/d-fine/Dataland/wiki/Mapping-to-EU-Taxonomy-Non%E2%80%90Financials-%282020-852%29-Framework/#list-of-data-points-in-eu-taxonomy-non-financials-2020852).
+The calculation logic for these data points is provided for each respective data point in the [List of data points in EU Taxonomy Non-Financials](https://github.com/d-fine/Dataland/wiki/EU-Taxonomy-mapping-for-non%E2%80%90financial-undertakings%3A-new-template-%E2%86%92-old-template#list-of-data-points-in-eu-taxonomy-non-financials).
 
 ### Mapping to Non-Aligned Activities *(not yet implemented for old EU Taxonomy Non-Financials - Expected implementation date: mid-August)*
 
@@ -66,7 +66,7 @@ Each activity has the following properties, which are mapped as described below:
 
 These data points already existed in the **EU Taxonomy Non-Financials** framework and were updated in line with the new templates. Updates may affect the data point’s name, category, subcategory, tooltip, and export alias.
 
-For each updated data point, the corresponding data point in the **EU Taxonomy Non-Financials (2026/73)** framework is provided in the [List of data points in EU Taxonomy Non-Financials](https://github.com/d-fine/Dataland/wiki/Mapping-to-EU-Taxonomy-Non%E2%80%90Financials-%282020-852%29-Framework/#list-of-data-points-in-eu-taxonomy-non-financials-2020852).
+For each updated data point, the corresponding data point in the **EU Taxonomy Non-Financials (2026/73)** framework is provided in the [List of data points in EU Taxonomy Non-Financials](https://github.com/d-fine/Dataland/wiki/EU-Taxonomy-mapping-for-non%E2%80%90financial-undertakings%3A-new-template-%E2%86%92-old-template#list-of-data-points-in-eu-taxonomy-non-financials).
 
 ## 4. Legacy Data Points Exclusive to EU Taxonomy Non-Financials
 
