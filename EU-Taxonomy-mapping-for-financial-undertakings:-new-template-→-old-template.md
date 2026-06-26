@@ -233,14 +233,16 @@ These data points were removed from the EU Taxonomy Financials template and ther
 * Total of Absolute Premiums of Taxonomy-eligible but Taxonomy-non-aligned Activities:	![Calculated Data Point](https://img.shields.io/badge/Calculated%20Data%20Point-D68C45)
 ```math
 \begin{aligned}
-\text{Total of Absolute Premiums of Taxonomy-eligible Activities} - \text{Total of Absolute Premiums of Taxonomy-aligned Activities}
+& \text{Total of Absolute Premiums of Taxonomy-eligible Activities} \\
+- & \text{Total of Absolute Premiums of Taxonomy-aligned Activities}
 \end{aligned}
 ```
 
 * Total of Absolute Premiums of Taxonomy-non-eligible Activities:	![Calculated Data Point](https://img.shields.io/badge/Calculated%20Data%20Point-D68C45)
 ```math
 \begin{aligned}
- \text{Total of Absolute Premiums} - \text{Total of Absolute Premiums of Taxonomy-eligible Activities} 
+& \text{Total of Absolute Premiums} \\
+ - & \text{Total of Absolute Premiums of Taxonomy-eligible Activities} 
 \end{aligned}
 ```
 
@@ -248,7 +250,8 @@ These data points were removed from the EU Taxonomy Financials template and ther
 * Proportion of Absolute Premiums of Taxonomy-eligible but Taxonomy-non-aligned Activities:	![Calculated Data Point](https://img.shields.io/badge/Calculated%20Data%20Point-D68C45)
 ```math
 \begin{aligned}
-\text{Proportion of Absolute Premiums of Taxonomy-eligible Activities} - \text{Proportion of Absolute Premiums of Taxonomy-aligned Activities} 
+& \text{Proportion of Absolute Premiums of Taxonomy-eligible Activities} \\
+  - & \text{Proportion of Absolute Premiums of Taxonomy-aligned Activities} 
 \end{aligned}
 ```
 
