@@ -136,7 +136,8 @@ These data points were newly introduced in the **EU Taxonomy Financials (2026/73
 * Assets covered by the KPI - monetary amount:	![Calculated Data Point](https://img.shields.io/badge/Calculated%20Data%20Point-D68C45)
 ```math
 \begin{aligned}
-\dfrac{\text{Weighted Average Value of all Investments - Turnover-based monetary amount}}{\text{Weighted Average Value of all Investments - Turnover-based in Percent}}
+& \text{Weighted Average Value of all Investments - Turnover-based monetary amount} \\
+\div & \text{Weighted Average Value of all Investments - Turnover-based in Percent}
 \end{aligned}
 ```
 
@@ -276,7 +277,8 @@ These data points were newly introduced in the **EU Taxonomy Financials (2026/73
 * Assets covered by the KPI - monetary amount:	![Calculated Data Point](https://img.shields.io/badge/Calculated%20Data%20Point-D68C45)
 ```math
 \begin{aligned}
-\dfrac{\text{Weighted Average Value of all Investments - Turnover-based monetary amount}}{\text{Weighted Average Value of all Investments - Turnover-based in Percent}}
+& \text{Weighted Average Value of all Investments - Turnover-based monetary amount} \\
+\div & \text{Weighted Average Value of all Investments - Turnover-based in Percent}
 \end{aligned}
 ```
 
