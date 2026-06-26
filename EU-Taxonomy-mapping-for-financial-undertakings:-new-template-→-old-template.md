@@ -184,14 +184,16 @@ These data points were removed from the EU Taxonomy Financials template and ther
 * Weighted Average Value of all Investments - Turnover-based monetary amount:	![Calculated Data Point](https://img.shields.io/badge/Calculated%20Data%20Point-D68C45)
 ```math
 \begin{aligned}
-\text{Assets covered by the KPI - monetary amount} \times \text{Share of Turnover-based KPI in Percent - Aligned}
+& \text{Assets covered by the KPI - monetary amount} \\
+\times & \text{Share of Turnover-based KPI in Percent - Aligned}
 \end{aligned}
 ```
 
 * Weighted Average Value of all Investments - CapEx-based monetary amount:	![Calculated Data Point](https://img.shields.io/badge/Calculated%20Data%20Point-D68C45)
 ```math
 \begin{aligned}
-\text{Assets covered by the KPI - monetary amount} \times \text{Share of CapEx-based KPI in Percent - Aligned}
+& \text{Assets covered by the KPI - monetary amount} \\
+\times & \text{Share of CapEx-based KPI in Percent - Aligned}
 \end{aligned}
 ```
 
@@ -280,14 +282,16 @@ These data points were removed from the EU Taxonomy Financials template and ther
 * Weighted Average Value of all Investments - Turnover-based monetary amount:	![Calculated Data Point](https://img.shields.io/badge/Calculated%20Data%20Point-D68C45)
 ```math
 \begin{aligned}
-\text{Assets covered by the KPI - monetary amount} \times \text{Share of Turnover-based KPI in Percent - Aligned}
+& \text{Assets covered by the KPI - monetary amount} \\
+\times & \text{Share of Turnover-based KPI in Percent - Aligned}
 \end{aligned}
 ```
 
 * Weighted Average Value of all Investments - CapEx-based monetary amount:	![Calculated Data Point](https://img.shields.io/badge/Calculated%20Data%20Point-D68C45)
 ```math
 \begin{aligned}
-\text{Assets covered by the KPI - monetary amount} \times \text{Share of CapEx-based KPI in Percent - Aligned}
+& \text{Assets covered by the KPI - monetary amount} \\
+\times & \text{Share of CapEx-based KPI in Percent - Aligned}
 \end{aligned}
 ```
 
