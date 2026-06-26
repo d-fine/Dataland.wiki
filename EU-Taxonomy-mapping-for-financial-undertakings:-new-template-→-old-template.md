@@ -18,13 +18,13 @@ These data points are used in both frameworks without any change in meaning or u
 
 These data points do not exist directly in the **EU Taxonomy Financials (2026/73)** framework but can be calculated from data points available in that framework.
 
-The calculation logic for these data points is provided for each respective data point in the [List of Data Points in EU Taxonomy Financials](https://github.com/d-fine/Dataland/wiki/EU-Taxonomy-mapping-for-financial-undertakings%3A-new-template-%E2%86%92-old-template#list-of-data-points-in-eu-taxonomy-financials).
+The calculation logic for these data points is provided for each respective data point in the [List of Data Points in EU Taxonomy Financials](https://github.com/d-fine/Dataland/wiki/EU-Taxonomy-mapping-for-financial-undertakings:-new-template-%E2%86%92-old-template#list-of-data-points-in-eu-taxonomy-financials).
 
 ## 3. Data Points with Minor Changes
 
 These data points already existed in the **EU Taxonomy Financials** framework and were updated in line with the new templates. Updates may affect the data point’s name, category, subcategory, tooltip, and export alias.
 
-For each updated data point, the corresponding data point in the **EU Taxonomy Financials (2026/73)** framework is provided in the [List of Data Points in EU Taxonomy Financials](https://github.com/d-fine/Dataland/wiki/EU-Taxonomy-mapping-for-financial-undertakings%3A-new-template-%E2%86%92-old-template#list-of-data-points-in-eu-taxonomy-financials).
+For each updated data point, the corresponding data point in the **EU Taxonomy Financials (2026/73)** framework is provided in the [List of Data Points in EU Taxonomy Financials](https://github.com/d-fine/Dataland/wiki/EU-Taxonomy-mapping-for-financial-undertakings:-new-template-%E2%86%92-old-template#list-of-data-points-in-eu-taxonomy-financials).
 
 ## 4. Legacy Data Points Exclusive to EU Taxonomy Financials
 
