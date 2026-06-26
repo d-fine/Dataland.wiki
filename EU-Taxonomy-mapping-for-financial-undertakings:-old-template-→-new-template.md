@@ -26,7 +26,7 @@ The calculation logic for these data points is provided for each respective data
 
 These data points already existed in the old **EU Taxonomy Financials** framework and were updated in line with the new templates. Updates may affect the data point’s name, category, subcategory, tooltip, and export alias.
 
-For each updated data point, the corresponding data point in the **EU Taxonomy Financials** framework is provided in the [List of Data Points in EU Taxonomy Financials (2026/73)](https://github.com/d-fine/Dataland/wiki/Mapping-to-EU-Taxonomy-Financials-%282026-73%29-Framework/#list-of-data-points-in-eu-taxonomy-financials-202673).
+For each updated data point, the corresponding data point in the old **EU Taxonomy Financials** framework is provided in the [List of Data Points in EU Taxonomy Financials (2026/73)](https://github.com/d-fine/Dataland/wiki/Mapping-to-EU-Taxonomy-Financials-%282026-73%29-Framework/#list-of-data-points-in-eu-taxonomy-financials-202673).
 
 ## 4. New Data Points Related to Nuclear and Gas Activities (N&G) Exclusive to EU Taxonomy Financials (2026/73)
 
