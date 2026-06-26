@@ -2,7 +2,7 @@
 
 This page describes the mapping from the old EU Taxonomy Financials template introduced by Regulation (EU) 2020/852 to Dataland’s new EU Taxonomy Financials (2026/73) framework based on Regulation (EU) 2026/73.
 
-The data points in the **EU Taxonomy Financials (2026/73)** framework are grouped into five categories based on how they relate to the old **EU Taxonomy Financials** framework:
+The data points in the **EU Taxonomy Financials (2026/73)** framework are grouped into five categories based on how they relate to the **EU Taxonomy Financials** framework:
 1. Unchanged Data Points
 2. Calculated Data Points
 3. Data Points with Minor Changes
@@ -18,23 +18,23 @@ These data points are used in both frameworks without any change in meaning or u
 
 ## 2. Calculated Data Points
 
-These data points do not exist directly in the old **EU Taxonomy Financials** framework but can be calculated from data points available in that framework.
+These data points do not exist directly in the **EU Taxonomy Financials** framework but can be calculated from data points available in that framework.
 
 The calculation logic for these data points is provided for each respective data point in the [List of Data Points in EU Taxonomy Financials (2026/73)](https://github.com/d-fine/Dataland/wiki/Mapping-to-EU-Taxonomy-Financials-%282026-73%29-Framework/#list-of-data-points-in-eu-taxonomy-financials-202673).
 
 ## 3. Data Points with Minor Changes
 
-These data points already existed in the old **EU Taxonomy Financials** framework and were updated in line with the new templates. Updates may affect the data point’s name, category, subcategory, tooltip, and export alias.
+These data points already existed in the **EU Taxonomy Financials** framework and were updated in line with the new templates. Updates may affect the data point’s name, category, subcategory, tooltip, and export alias.
 
-For each updated data point, the corresponding data point in the old **EU Taxonomy Financials** framework is provided in the [List of Data Points in EU Taxonomy Financials (2026/73)](https://github.com/d-fine/Dataland/wiki/Mapping-to-EU-Taxonomy-Financials-%282026-73%29-Framework/#list-of-data-points-in-eu-taxonomy-financials-202673).
+For each updated data point, the corresponding data point in the **EU Taxonomy Financials** framework is provided in the [List of Data Points in EU Taxonomy Financials (2026/73)](https://github.com/d-fine/Dataland/wiki/Mapping-to-EU-Taxonomy-Financials-%282026-73%29-Framework/#list-of-data-points-in-eu-taxonomy-financials-202673).
 
 ## 4. New Data Points Related to Nuclear and Gas Activities (N&G) Exclusive to EU Taxonomy Financials (2026/73)
 
-These data points do not exist in the old **EU Taxonomy Financials** framework or in the **EU Taxonomy Nuclear and Gas** framework as standalone fields. However, they are related to data points in the **EU Taxonomy Nuclear and Gas** framework.
+These data points do not exist in the **EU Taxonomy Financials** framework or in the **EU Taxonomy Nuclear and Gas** framework as standalone fields. However, they are related to data points in the **EU Taxonomy Nuclear and Gas** framework.
 
 ## 5. New Data Points Exclusive to EU Taxonomy Financials (2026/73)
 
-These data points were newly introduced in the **EU Taxonomy Financials (2026/73)** framework and do not exist in the old **EU Taxonomy Financials** framework.
+These data points were newly introduced in the **EU Taxonomy Financials (2026/73)** framework and do not exist in the **EU Taxonomy Financials** framework.
 
 # List of Data Points in EU Taxonomy Financials (2026/73)
 
