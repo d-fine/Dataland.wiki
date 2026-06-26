@@ -24,8 +24,9 @@ As additional features for the EU Taxonomy frameworks are still being planned, f
 
 The following four pages describe the mapping at data point level:
 
-- EU Taxonomy Financials: old template → new template
-- EU Taxonomy Non-Financials: old template → new template
+- Financials: old template → new template ()
+- Non-Financials: old template → new template
 
-- EU Taxonomy Financials: new template → old template
-- EU Taxonomy Non-Financials: new template → old template
+- Financials: new template → old template ([EU Taxonomy mapping for financial undertakings: new template → old template
+](https://github.com/d-fine/Dataland/wiki/EU-Taxonomy-mapping-for-financial-undertakings:-new-template-%E2%86%92-old-template))
+- Non-Financials: new template → old template
