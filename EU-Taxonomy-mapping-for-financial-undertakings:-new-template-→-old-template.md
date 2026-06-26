@@ -1,6 +1,6 @@
 # Overview
 
-This page describes the mapping from the new EU Taxonomy Financials template introduced by Regulation (EU) 2026/73 to Dataland’s **EU Taxonomy Financials** framework based on Regulation (EU) 2020/852.
+This page describes the mapping from the new EU Taxonomy Financials template introduced by Regulation (EU) 2026/73 to Dataland’s old **EU Taxonomy Financials** framework based on Regulation (EU) 2020/852.
 
 The data points in the **EU Taxonomy Financials** framework are grouped into four categories based on how they relate to the **EU Taxonomy Financials (2026/73)** framework:
 1. Unchanged Data Points
