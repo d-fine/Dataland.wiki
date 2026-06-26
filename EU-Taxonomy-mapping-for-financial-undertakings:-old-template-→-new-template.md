@@ -34,7 +34,7 @@ These data points do not exist in the **EU Taxonomy Financials** framework or in
 
 ## 5. New Data Points Exclusive to EU Taxonomy Financials (2026/73)
 
-These data points were newly introduced in the **EU Taxonomy Financials (2026/73)** framework and do not exist in the **EU Taxonomy Financials** framework.
+These data points were newly introduced in the **EU Taxonomy Financials (2026/73)** framework and do not exist in the old **EU Taxonomy Financials** framework.
 
 # List of Data Points in EU Taxonomy Financials (2026/73)
 
