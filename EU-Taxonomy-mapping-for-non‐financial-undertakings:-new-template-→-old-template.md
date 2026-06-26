@@ -1,6 +1,6 @@
 # Overview
 
-This page describes the mapping from the new EU Taxonomy Non-Financials template introduced by Regulation (EU) 2026/73 to Dataland’s old EU Taxonomy Non-Financials framework based on Regulation (EU) 2020/852.
+This page describes the mapping from the new EU Taxonomy Non-Financials template introduced by Regulation (EU) 2026/73 to Dataland’s old **EU Taxonomy Non-Financials** framework based on Regulation (EU) 2020/852.
 
 The data points in the **EU Taxonomy Non-Financials** framework are grouped into four categories based on how they relate to the **EU Taxonomy Non-Financials (2026/73)** framework:
 1. Unchanged Data Points
@@ -64,7 +64,7 @@ Each activity has the following properties, which are mapped as described below:
 
 ## 3. Data Points with Minor Changes
 
-These data points already existed in the old **EU Taxonomy Non-Financials** framework and were updated in line with the new templates. Updates may affect the data point’s name, category, subcategory, tooltip, and export alias.
+These data points already existed in the **EU Taxonomy Non-Financials** framework and were updated in line with the new templates. Updates may affect the data point’s name, category, subcategory, tooltip, and export alias.
 
 For each updated data point, the corresponding data point in the **EU Taxonomy Non-Financials (2026/73)** framework is provided in the [List of data points in EU Taxonomy Non-Financials](https://github.com/d-fine/Dataland/wiki/Mapping-to-EU-Taxonomy-Non%E2%80%90Financials-%282020-852%29-Framework/#list-of-data-points-in-eu-taxonomy-non-financials-2020852).
 
