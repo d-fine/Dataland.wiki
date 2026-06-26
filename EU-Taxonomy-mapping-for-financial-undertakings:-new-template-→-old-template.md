@@ -61,35 +61,40 @@ These data points were removed from the EU Taxonomy Financials template and ther
 * Total Amount of Assets towards Taxonomy-relevant Sectors (Taxonomy-eligible):	![Calculated Data Point](https://img.shields.io/badge/Calculated%20Data%20Point-D68C45)
 ```math
 \begin{aligned}
-\text{Turnover-based Total (gross) Carrying Amount} \times \text{Substantial Contribution to any of the six Environmental Objectives in Percent - Eligible}
+& \text{Turnover-based Total (gross) Carrying Amount} \\
+\times & \text{Substantial Contribution to any of the six Environmental Objectives in Percent - Eligible}
 \end{aligned}
 ```
 
 * Total Amount of Assets which are Environmentally Sustainable (Taxonomy-aligned):	![Calculated Data Point](https://img.shields.io/badge/Calculated%20Data%20Point-D68C45)
 ```math
 \begin{aligned}
-\text{Turnover-based Total (gross) Carrying Amount} \times \text{Substantial Contribution to any of the six Environmental Objectives in Percent - Aligned}
+& \text{Turnover-based Total (gross) Carrying Amount}  \\
+\times & \text{Substantial Contribution to any of the six Environmental Objectives in Percent - Aligned}
 \end{aligned}
 ```
 
 * Total Amount of Environmentally Sustainable Assets which are Use of Proceeds:	![Calculated Data Point](https://img.shields.io/badge/Calculated%20Data%20Point-D68C45)
 ```math
 \begin{aligned}
-\text{Turnover-based Total (gross) Carrying Amount} \times \text{Substantial Contribution to any of the six Environmental Objectives in Percent - Of which Use of Proceeds}
+& \text{Turnover-based Total (gross) Carrying Amount}  \\
+\times & \text{Substantial Contribution to any of the six Environmental Objectives in Percent - Of which Use of Proceeds}
 \end{aligned}
 ```
 
 * Total Amount of Environmentally Sustainable Assets which are Transitional:	![Calculated Data Point](https://img.shields.io/badge/Calculated%20Data%20Point-D68C45)
 ```math
 \begin{aligned}
-\text{Turnover-based Total (gross) Carrying Amount} \times \text{Substantial Contribution to any of the six Environmental Objectives in Percent - Of which Transitional}
+& \text{Turnover-based Total (gross) Carrying Amount}  \\
+\times & \text{Substantial Contribution to any of the six Environmental Objectives in Percent - Of which Transitional}
 \end{aligned}
 ```
 
 * Total Amount of Environmentally Sustainable Assets which are Enabling:	![Calculated Data Point](https://img.shields.io/badge/Calculated%20Data%20Point-D68C45)
 ```math
 \begin{aligned}
-\text{Turnover-based Total (gross) Carrying Amount} \times \text{Substantial Contribution to any of the six Environmental Objectives in Percent - Of which Enabling}
+& \text{Turnover-based Total (gross) Carrying Amount}  \\
+\times & \text{Substantial Contribution to any of the six Environmental Objectives in Percent - Of which Enabling}
 \end{aligned}
 ```
 
