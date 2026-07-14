@@ -14,6 +14,4 @@
 
 [Specification of the PCAF Framework](https://github.com/d-fine/Dataland/blob/main/dataland-framework-toolbox/inputs/pcaf/pcaf.csv)
 
-[Specification of the VSME Framework](https://github.com/d-fine/Dataland/blob/main/dataland-framework-toolbox/inputs/vsme/vsme.csv)
-
 [Mapping between old and new Eu Taxonomy templates](https://github.com/d-fine/Dataland/wiki/Mapping-between-old-and-new-EU-Taxonomy-templates-on-Dataland)
