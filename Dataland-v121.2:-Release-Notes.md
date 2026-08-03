@@ -1,0 +1,2 @@
+## DALA-7637: Fix Broken Data Sourcing Request Endpoint
+Fixed a bug introduced with Release 122.0 in ticket [DALA-7471](https://github.com/d-fine/Dataland/wiki/Dataland-v121.0:-Release-Notes#dala-7471-consolidate-data-availability-checks), which broke the request creation for portfolio monitoring.
