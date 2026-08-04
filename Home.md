@@ -46,8 +46,10 @@ Dataland currently supports 4 frameworks, giving users the possibility to explor
 
 The EU Taxonomy regulation supports companies (both financial and non-financial) in capturing their environmentally sustainable economic activities.
 
-* Please find the documentation for the EU Taxonomy framework for **non-financial** companies [here](https://github.com/d-fine/Dataland/blob/main/documentation/frameworks/Dataland%20EU%20Taxonomy%20Data%20Framework%20IS.pdf).
-* Please find the documentation for the EU Taxonomy framework for **financial** companies [here](https://github.com/d-fine/Dataland/blob/main/documentation/frameworks/Dataland%20EU%20Taxonomy%20Data%20Framework%20FS.pdf).
+* Please find the documentation for the EU Taxonomy framework for **non-financial** companies, that report with the old template [here](https://github.com/d-fine/Dataland/tree/main/dataland-framework-toolbox/inputs/euTaxonomyNonFinancials).
+* Please find the documentation for the EU Taxonomy framework for **non-financial** companies, that report with the new 2026 template [here](https://github.com/d-fine/Dataland/tree/main/dataland-framework-toolbox/inputs/eutaxonomy-non-financials-2026-73).
+* Please find the documentation for the EU Taxonomy framework for **financial** companies, that report with the old template [here](https://github.com/d-fine/Dataland/tree/main/dataland-framework-toolbox/inputs/eu-taxonomy-financials).
+* Please find the documentation for the EU Taxonomy framework for **financial** companies, that report with the new 2026 template [here](https://github.com/d-fine/Dataland/tree/main/dataland-framework-toolbox/inputs/eutaxonomy-financials-2026-73).
 
 ## 2. Sustainable Finance Disclosure Regulation
 
