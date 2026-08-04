@@ -55,17 +55,17 @@ The EU Taxonomy regulation supports companies (both financial and non-financial)
 
 The Sustainable Finance Disclosure Regulation (SFDR) helps investors to properly assess how sustainability risks are integrated in the investment decision process.
 
-Please find the documentation for the SFDR framework [here](https://github.com/d-fine/Dataland/blob/main/documentation/frameworks/Dataland%20SFDR%20Data%20Framework.pdf).
+Please find the documentation for the SFDR framework [here](https://github.com/d-fine/Dataland/tree/main/dataland-framework-toolbox/inputs/sfdr).
 
 ## 3. German Supply Chain Due Diligence Act
 
 The _Lieferkettensorgfaltspflichtengesetz_ (LkSG) is a German law requiring companies to monitor human rights and environmental risks in their supply chains. 
 
-Please find the documentation for the LkSG framework [here](https://github.com/d-fine/Dataland/blob/main/documentation/frameworks/Dataland%20LkSG%20Data%20Framework.pdf).
+Please find the documentation for the LkSG framework [here](https://github.com/d-fine/Dataland/tree/main/dataland-framework-toolbox/inputs/lksg).
 
-## 4. Small and Medium-sized Enterprises
+## 4. PCAF
 
-This SME questionnaire has been developed in partnership with the State of Hessen and the chamber of commerce in Germany. It aims to help small and medium enterprises report on sustainability.
+Please find the documentation for the PCAF framework [here](https://github.com/d-fine/Dataland/tree/main/dataland-framework-toolbox/inputs/pcaf).
 
 # Contribution
 
