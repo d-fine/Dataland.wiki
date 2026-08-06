@@ -19,7 +19,7 @@ These data points are used in both frameworks without any change in meaning or u
 
 These data points do not exist directly in the **EU Taxonomy Non-Financials** framework but can be calculated from existing data points in that framework.
 
-The calculation logic for these data points is provided for each respective data point in the [List of Data Points in EU Taxonomy Non-Financials (2026/73)](https://github.com/d-fine/Dataland/wiki/EU-Taxonomy-mapping-for-non%E2%80%90financial-undertakings:-old-template-%E2%86%92-new-template#list-of-data-points-in-eu-taxonomy-non-financials-202673).
+The calculation logic for these data points is provided for each respective data point in the [List of Data Points in EU Taxonomy Non-Financials (2026/73)](https://github.com/d-fine/Dataland/wiki/EU-Taxonomy-mapping-for-non%E2%80%90financial-undertakings-old-template-%E2%86%92-new-template#list-of-data-points-in-eu-taxonomy-non-financials-202673).
 
 ### Mapping to Eligible or Aligned Activities *(not yet implemented for EU Taxonomy Non-Financials (2026/73) - Expected implementation date: mid-August)*
 
