@@ -25,11 +25,11 @@ As additional features for the EU Taxonomy frameworks are still being planned, f
 The following four pages describe the mapping at data point level:
 
 - [EU Taxonomy mapping for financial undertakings: old template → new template
-](https://github.com/d-fine/Dataland/wiki/EU-Taxonomy-mapping-for-financial-undertakings:-old-template-%E2%86%92-new-template)
-- [EU Taxonomy mapping for non-financial undertakings: old template → new template
-](https://github.com/d-fine/Dataland/wiki/EU-Taxonomy-mapping-for-non%E2%80%90financial-undertakings:-old-template-%E2%86%92-new-template)
+](https://github.com/d-fine/Dataland/wiki/EU-Taxonomy-mapping-for-financial-undertakings-old-template-%E2%86%92-new-template)
+- [EU Taxonomy mapping for non-financial undertakings old template → new template
+](https://github.com/d-fine/Dataland/wiki/EU-Taxonomy-mapping-for-non%E2%80%90financial-undertakings-old-template-%E2%86%92-new-template)
 
-- [EU Taxonomy mapping for financial undertakings: new template → old template
+- [EU Taxonomy mapping for financial undertakings new template → old template
 ](https://github.com/d-fine/Dataland/wiki/EU-Taxonomy-mapping-for-financial-undertakings:-new-template-%E2%86%92-old-template)
-- [EU Taxonomy mapping for non-financial undertakings: new template → old template
-](https://github.com/d-fine/Dataland/wiki/EU-Taxonomy-mapping-for-non%E2%80%90financial-undertakings:-new-template-%E2%86%92-old-template)
+- [EU Taxonomy mapping for non-financial undertakings new template → old template
+](https://github.com/d-fine/Dataland/wiki/EU-Taxonomy-mapping-for-non%E2%80%90financial-undertakings-new-template-%E2%86%92-old-template)
