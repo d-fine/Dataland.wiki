@@ -1,4 +1,5 @@
 The following is a list of all published Dataland release notes, from latest to oldest:
+* [Release notes for v124.0](https://github.com/d-fine/Dataland/wiki/Dataland-v124.0:-Release-Notes)
 * [Release notes for v123.0](https://github.com/d-fine/Dataland/wiki/Dataland-v123.0:-Release-Notes)
 * [Release notes for v122.0](https://github.com/d-fine/Dataland/wiki/Dataland-v122.0:-Release-Notes)
 * [Release notes for v121.0](https://github.com/d-fine/Dataland/wiki/Dataland-v121.0:-Release-Notes)
