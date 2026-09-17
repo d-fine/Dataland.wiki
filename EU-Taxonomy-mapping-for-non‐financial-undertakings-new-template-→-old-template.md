@@ -34,7 +34,7 @@ Each activity has the following properties, which are mapped as described below:
 | KPI (%) | Eligible or Aligned Activities – Eligible KPI (%) |
 
 
-### Mapping to Aligned Activities *(not yet implemented for the old EU Taxonomy Non-Financials - Expected implementation date: mid-August)*
+### Mapping to Aligned Activities *(not yet implemented for the old EU Taxonomy Non-Financials)*
 
 The data point **Aligned Activities** contains a list of activities. These activities are mapped from the **Eligible or Aligned Activities** section of the **EU Taxonomy Non-Financials (2026/73)** framework.
 
