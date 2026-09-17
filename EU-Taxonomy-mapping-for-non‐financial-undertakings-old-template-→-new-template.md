@@ -15,13 +15,13 @@ General information on the mapping between old and new EU Taxonomy templates on 
 
 These data points are used in both frameworks without any change in meaning or usage.
 
-## 2. Calculated Data Points *(not yet implemented for EU Taxonomy Non-Financials (2026/73) - Expected implementation date: mid-August)*
+## 2. Calculated Data Points
 
 These data points do not exist directly in the **EU Taxonomy Non-Financials** framework but can be calculated from existing data points in that framework.
 
 The calculation logic for these data points is provided for each respective data point in the [List of Data Points in EU Taxonomy Non-Financials (2026/73)](https://github.com/d-fine/Dataland/wiki/EU-Taxonomy-mapping-for-non%E2%80%90financial-undertakings-old-template-%E2%86%92-new-template#list-of-data-points-in-eu-taxonomy-non-financials-202673).
 
-### Mapping to Eligible or Aligned Activities *(not yet implemented for EU Taxonomy Non-Financials (2026/73) - Expected implementation date: mid-August)*
+### Mapping to Eligible or Aligned Activities
 
 The data point **Eligible or Aligned Activities** contains a list of activities. These activities are mapped from the **Non-Aligned Activities** and **Aligned Activities** sections of the **EU Taxonomy Non-Financials** framework.
 
@@ -49,7 +49,7 @@ These data points already existed in the **EU Taxonomy Non-Financials** framewor
 
 For each updated data point, the corresponding data point in the **EU Taxonomy Non-Financials** framework is provided in the [List of Data Points in EU Taxonomy Non-Financials (2026/73)](https://github.com/d-fine/Dataland/wiki/EU-Taxonomy-mapping-for-non%E2%80%90financial-undertakings-old-template-%E2%86%92-new-template#list-of-data-points-in-eu-taxonomy-non-financials-202673).
 
-## 4. New Data Points Related to Nuclear and Gas Activities (N&G) Exclusive to EU Taxonomy Non-Financials (2026/73) *(not yet implemented for EU Taxonomy Non-Financials (2026/73) - Expected implementation date: mid-August)*
+## 4. New Data Points Related to Nuclear and Gas Activities (N&G) Exclusive to EU Taxonomy Non-Financials (2026/73) 
 
 These data points do not exist in the **EU Taxonomy Non-Financials** framework or in the **EU Taxonomy Nuclear and Gas** framework as standalone fields. However, they are related to data points from the **EU Taxonomy Nuclear and Gas** framework.
 
