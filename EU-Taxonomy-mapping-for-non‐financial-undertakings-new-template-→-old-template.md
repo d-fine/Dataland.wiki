@@ -14,13 +14,13 @@ General information on the mapping between old and new EU Taxonomy templates on 
 
 These data points are used in both frameworks without any change in meaning or usage.
 
-## 2. Calculated Data Points *(not yet implemented for the old EU Taxonomy Non-Financials - Expected implementation date: mid-August)*
+## 2. Calculated Data Points
 
 These data points do not exist directly in the **EU Taxonomy Non-Financials (2026/73)** framework but can be calculated from existing data points in that framework.
 
 The calculation logic for these data points is provided for each respective data point in the [List of data points in EU Taxonomy Non-Financials](https://github.com/d-fine/Dataland/wiki/EU-Taxonomy-mapping-for-non%E2%80%90financial-undertakings%3A-new-template-%E2%86%92-old-template#list-of-data-points-in-eu-taxonomy-non-financials).
 
-### Mapping to Non-Aligned Activities *(not yet implemented for old EU Taxonomy Non-Financials - Expected implementation date: mid-August)*
+### Mapping to Non-Aligned Activities *(not yet implemented for old EU Taxonomy Non-Financials)*
 
 The data point **Non-Aligned Activities** contains a list of activities. These activities are mapped from the **Eligible or Aligned Activities** section of the **EU Taxonomy Non-Financials (2026/73)** framework.
 
