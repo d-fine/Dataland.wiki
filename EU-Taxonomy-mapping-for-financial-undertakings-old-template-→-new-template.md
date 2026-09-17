@@ -71,7 +71,7 @@ These data points were newly introduced in the **EU Taxonomy Financials (2026/73
 * Turnover-based Total Amount Of Non-Assessed Exposures - Of which Exposures Financing Counterparties Reporting no Taxonomy-eligible Activities:	![New Data Point](https://img.shields.io/badge/New%20Data%20Point-3A7CA5)
 * Turnover-based Total Amount Of Non-Assessed Exposures - Of which Not Assessed Considered Non-Material by the Credit Institution:	![New Data Point](https://img.shields.io/badge/New%20Data%20Point-3A7CA5)
 
-### CapEx-based Assets for Calculation of Green Asset Ratio *(not yet implemented for EU Taxonomy Financials (2026/73) - Expected implementation date: 03.07.2026)*
+### CapEx-based Assets for Calculation of Green Asset Ratio
 
 * CapEx-based Total (gross) Carrying Amount:	![New Data Point](https://img.shields.io/badge/New%20Data%20Point-3A7CA5)
 * CapEx-based Total Amount of Non-Assessed Exposures:	![New Data Point](https://img.shields.io/badge/New%20Data%20Point-3A7CA5)
