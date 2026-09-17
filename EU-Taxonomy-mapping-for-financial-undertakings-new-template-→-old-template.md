@@ -14,7 +14,7 @@ General information on the mapping between old and new EU Taxonomy templates on 
 
 These data points are used in both frameworks without any change in meaning or usage.
 
-## 2. Calculated Data Points *(not yet implemented for the old EU Taxonomy Financials framework - Expected implementation date: mid-August)*
+## 2. Calculated Data Points
 
 These data points do not exist directly in the **EU Taxonomy Financials (2026/73)** framework but can be calculated from data points available in that framework.
 
