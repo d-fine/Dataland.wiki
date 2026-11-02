@@ -1,4 +1,54 @@
 # Data requests
+
+## Request Status
+
+A request has three related status fields: **Request State**, **Data Sourcing State**, and the overall **State** displayed on the request.
+
+### Request State
+
+The **Request State** provides a high-level overview of a request’s progress.
+
+| Status | Description |
+|---|---|
+| `open` | The request has not yet been validated. |
+| `processing` | The request is being worked on. |
+| `processed` | The request has been completed. |
+| `withdrawn` | The request has been withdrawn by the user or an administrator. |
+
+### Data Sourcing State
+
+The **Data Sourcing State** describes the request’s progress through validation, document sourcing, and data processing.
+
+| Status | Description |
+|---|---|
+| `initialized` | The request has been validated. |
+| `documentSourcing` | Documents are being searched for. |
+| `documentSourcingDone` | Documents have been found. |
+| `nonSourceableVerification` | No documents have been found, and the Dataland team is reviewing the request. |
+| `nonSourceable` | No relevant documents can be found for SFDR, or no EU Taxonomy reporting is available. |
+| `dataExtraction` | Data is being extracted. |
+| `dataVerification` | The data has been extracted and is currently being reviewed. |
+| `done` | The request is complete, and data has been provided. |
+
+### Overall State
+
+The **State** is displayed on the request and is derived from the combination of its **Request State** and **Data Sourcing State**.
+
+| State | Request State | Data Sourcing State |
+|---|---|---|
+| `open` | `open` | — |
+| `validated` | `processing` | `initialized` |
+| `document sourcing` | `processing` | `documentSourcing` |
+| `document verification` | `processing` | `documentSourcingDone` |
+| `data extraction` | `processing` | `dataExtraction` |
+| `data verification` | `processing` | `dataVerification` |
+| `non-sourceable verification` | `processing` | `nonSourceableVerification` |
+| `done` | `processed` | `done` |
+| `non-sourceable` | `processed` | `nonSourceable` |
+| `withdrawn` | `withdrawn` | — |
+
+A dash (`—`) means that no Data Sourcing State applies to that combination.
+
 ## Request priorities
 
 Each data request is given a priority based on the following criteria:
