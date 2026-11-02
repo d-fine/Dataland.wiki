@@ -1,40 +1,49 @@
-# The "notify immediately" flag of data requests
+# E-mail notifications
 
-When users create new data requests on Dataland, they can choose whether they wish to be informed immediately when something of relevance to that request happens, and this choice can be toggled by the user at request-level anytime. If a request is marked as "do not notify immediately", the user still receives all relevant information that was not sent immediately in a personal weekly summary e-mail, sent out each Sunday after midnight (the sending of the e-mail is skipped for a user in case there is nothing to report).
+Dataland sends e-mails to keep users and relevant contacts informed about
+updates and requests.
 
-After an open data request with "notify immediately" turned on is answered through QA-approved data and the corresponding immediate notification e-mail has been sent, the request is switched to "do not notify immediately". Users who still wish to be informed immediately on any further updates should reactivate immediate notifications for the answered request manually, in which case further data updates will not deactivate them for this request anymore.
+## Monitored portfolio updates
 
-# Immediate notifications
+If portfolio monitoring is enabled, you can choose how often you receive
+updates:
 
-The different kinds of immediate e-mail notifications sent out by Dataland to its users are as follows. In all cases, the relevant data request must be set to "notify immediately", otherwise the information will appear in the weekly summary e-mail instead.
-* "Data Available": Sent whenever relevant QA-approved data is available on Dataland for the very first time.
-* "Data Updated": Sent whenever there is an update to previously QA-approved data on Dataland in the form of the QA-approval of a new dataset for the same company, framework and reporting period.
-* "Data Non-Sourceable": Sent whenever an open request by the user is marked as non-sourceable because the requested data is not (yet) available.
+- **No notifications**
+- **Daily**
+- **Weekly**
+- **Monthly**
 
-Sample images of the different kinds of e-mails can be found at the end of this page.
+Notifications are sent only when there is relevant information for at least
+one company or framework in your monitored portfolio.
 
-# Summary e-mail
+The available updates include:
 
-The weekly summary e-mail is sent to each user for whom at least one immediate notification e-mail was not sent during the week because the relevant request was marked as "do not notify immediately". It consists of three sections, each corresponding to one of the types of immediate notification e-mails listed above. See the next section for a sample image of a summary e-mail.
+- newly available QA-approved data,
+- updates to previously available QA-approved data,
+- data reported as non-sourceable.
 
-# Images of the different kinds of e-mails
+### Sending times
 
-## "Data Available" immediate notification:
+| Frequency | Sending time |
+|-----------|--------------|
+| Daily | Every day at 07:00 |
+| Weekly | Every Monday at 07:00 |
+| Monthly | On the first day of each month at 07:00 |
 
-<img src="https://github.com/user-attachments/assets/dfcf127a-83ba-496a-9638-8171469f02c6" alt="data_available" width="400"/>
+The times refer to the `Europe/Berlin` time zone.
 
-## "Data Updated" immediate notification:
+## When no e-mail is sent
 
-<img src="https://github.com/user-attachments/assets/54a2d857-5be2-403b-881a-90c403afd7c2" alt="data_updated" width="400"/>
+A portfolio update e-mail is not sent if there are no relevant updates for
+the selected period.
 
-## "Data Non-Sourceable" immediate notification:
+You can also stop receiving portfolio notifications by selecting
+**No notifications** for the relevant monitored portfolio.
 
-<img src="https://github.com/user-attachments/assets/cb48fa25-14b0-4851-a96c-b2e9f0bfc35d" alt="data_non_sourceable" width="400"/>
+## Release notifications
 
-## Weekly summary e-mail:
+You can receive e-mail notifications about Dataland releases to the test and
+production environments.
 
-<img src="https://github.com/user-attachments/assets/1d493026-fd9b-4ad1-abe3-fa1c8e576f19" alt="data_request_summary_1" width="400"/>
-<br><br>
-<img src="https://github.com/user-attachments/assets/4fdfb126-72ed-4bf8-91fd-47375f4d0d90" alt="data_request_summary_2" width="400"/>
-<br><br>
-<img src="https://github.com/user-attachments/assets/15e30cc6-72d4-41d9-b8f3-f475c8e59623" alt="data_request_summary_3" width="400"/>
+To be added to the distribution list, please contact
+[info@dataland.com](mailto:info@dataland.com).
