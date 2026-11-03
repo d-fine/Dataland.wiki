@@ -29,8 +29,6 @@
     * ["Data Updated" immediate notification](https://github.com/d-fine/Dataland/wiki/Detailed-information-on-user-emails#data-updated-immediate-notification)
     * ["Data Non-Sourceable" immediate notification](https://github.com/d-fine/Dataland/wiki/Detailed-information-on-user-emails#data-non-sourceable-immediate-notification)
     * [Weekly summary e-mail](https://github.com/d-fine/Dataland/wiki/Detailed-information-on-user-emails#weekly-summary-e-mail)
-* [E-Mail notifications](https://github.com/d-fine/Dataland/wiki/E%E2%80%90Mail-notifications)
-  * [E-mail notifications](https://github.com/d-fine/Dataland/wiki/E%E2%80%90Mail-notifications#e-mail-notifications)
 * [General architecture patterns](https://github.com/d-fine/Dataland/wiki/General-architecture-patterns)
   * [Architecture Diagram](https://github.com/d-fine/Dataland/wiki/General-architecture-patterns#architecture-diagram)
 * [Quality Assurance process](https://github.com/d-fine/Dataland/wiki/Quality-Assurance-process)
