@@ -38,6 +38,10 @@ receive updates daily, weekly, or monthly. Notifications can also be disabled.
 
 For more detailed information, see [here](https://github.com/d-fine/Dataland/wiki/Detailed-information-on-user-emails).
 
+# Quality Assurance
+
+Learn more about how Dataland ensures a high Data Quality [here](https://github.com/d-fine/Dataland/wiki/How-Dataland-ensures-data-quality).
+
 # Supported frameworks
 Dataland currently supports 4 frameworks, giving users the possibility to explore, download, request and upload data for these frameworks. New frameworks are being regularly added to the platform. If you would like to request the addition of a framework, please contact [moritz.kiese@dataland.com](moritz.kiese@dataland.com).
 
