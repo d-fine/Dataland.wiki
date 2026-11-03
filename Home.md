@@ -31,13 +31,12 @@ For additional information regarding the quality buckets see the [Quality Bucket
 Note: When uploading data that allow for a comment, you are able to use Markdown formatting in these comments. An introductory guide for Markdown formatting can be found, e.g., here: [Markdown guide](https://www.markdownguide.org/getting-started/).
 
 ## 4. Stay informed on data
-Dataland sends out automatically generated e-mails to keep its users informed about relevant changes to the data on the platform. For example, users get informed when an open request of theirs is answered through new QA-approved data.
+Dataland sends automatically generated e-mails for several types of events.
 
-There are two types of auto-generated e-mails sent to Dataland users:
-* immediate notifications and
-* weekly summary e-mails.
+If portfolio monitoring is enabled, users can choose whether they want to
+receive updates daily, weekly, or monthly. Notifications can also be disabled.
 
-Users can control whether they want to be informed immediately at request-level. For more details on this and the different kinds of notification e-mails, see [here](https://github.com/d-fine/Dataland/wiki/Detailed-information-on-user-emails).
+For more detailed information, see [here](https://github.com/d-fine/Dataland/wiki/Detailed-information-on-user-emails).
 
 # Supported frameworks
 Dataland currently supports 4 frameworks, giving users the possibility to explore, download, request and upload data for these frameworks. New frameworks are being regularly added to the platform. If you would like to request the addition of a framework, please contact [moritz.kiese@dataland.com](moritz.kiese@dataland.com).
