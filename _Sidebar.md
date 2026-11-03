@@ -23,7 +23,7 @@
 * [Detailed information on user emails](https://github.com/d-fine/Dataland/wiki/Detailed-information-on-user-emails)
 * [General architecture patterns](https://github.com/d-fine/Dataland/wiki/General-architecture-patterns)
   * [Architecture Diagram](https://github.com/d-fine/Dataland/wiki/General-architecture-patterns#architecture-diagram)
-* [Quality Assurance process](https://github.com/d-fine/Dataland/wiki/Quality-Assurance-process)
+* [Quality Assurance process](https://github.com/d-fine/Dataland/wiki/How-Dataland-ensures-data-quality)
 * [Quality Buckets](https://github.com/d-fine/Dataland/wiki/Quality-Buckets)
   * [Decision tree](https://github.com/d-fine/Dataland/wiki/Quality-Buckets#decision-tree)
     * [Examples and further comments](https://github.com/d-fine/Dataland/wiki/Quality-Buckets#examples-and-further-comments)
