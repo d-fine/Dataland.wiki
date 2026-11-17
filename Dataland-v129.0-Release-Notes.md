@@ -4,7 +4,7 @@ Update the PCAF Framework - we added new mappings from SFDR into PCAF and did th
 ## DALA-7921 Implement edit data point for activity lists
 We added a new edit modal in edit mode on the dataset page. This allows QARG reviewers to edit complex datapoints (like activity datapoints) directly in on the platform making reviews better/easier.
 
-## DALA-7858 Allow the QARG reviewer to provide the reason for choosing provider on a QA-Rejected datapoint
+## DALA-7858 Allow the Reviewer to provide the reason for choosing provider on a QA-Rejected datapoint
 QARG reviewers can now supply a comment on their decision for which datapoint to select for a given kpi in all cases. This data will be used to improve the DALAI bot.
 
 ## DALA-7909 Create proxy entry with AI
