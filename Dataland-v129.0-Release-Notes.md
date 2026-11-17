@@ -13,3 +13,5 @@ We implemented a new service as part of Dataland that will later be used to sugg
 ## DALA-7704 Add PCAF to portfolio download
 The PCAF framework now replaces the column of Nuclear and Gas in the Portfolio overview and we added the possibility to select PCAF in the portfolio download dialog.
 
+## National economic and greenhouse gas data now available on Dataland
+We have implemented an annual process for uploading national economic and greenhouse gas data for the preceding year to public entities representing each country. Data for 2023, 2024 and 2025 is already available on Dataland.
