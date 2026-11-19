@@ -21,7 +21,7 @@ This dataset presents selected **national** economic and greenhouse gas indicato
 
 * National greenhouse gas emissions
 
-  Total national greenhouse gas emissions, expressed in tones of CO₂ equivalent.
+  Total national greenhouse gas emissions, expressed in tons of CO₂ equivalent.
 
   National greenhouse gas emissions are mapped on Dataland to _**Scope 1 and 2 and 3 GHG emissions**_ and _**Scope 1 GHG emissions**_ of the repective country entity.
 
